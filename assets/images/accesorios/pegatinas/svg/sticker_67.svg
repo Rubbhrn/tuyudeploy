@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 584" width="512" height="584"><defs>
+<clipPath id="nohead"><path clip-rule="evenodd" d="M-200 -200 H800 V800 H-200Z
+ M135 178 a121 107 0 1 0 242 0
+ a121 107 0 1 0 -242 0Z"/></clipPath>
+<clipPath id="hem"><rect x="0" y="0" width="512" height="400"/></clipPath>
+<clipPath id="torso"><path d="M200 262 C186 290 182 330 182 362 C182 402 212 424 256 424 C300 424 330 402 330 362 C330 330 326 290 312 262Z"/></clipPath>
+</defs><g transform="translate(0 70)"><g transform="translate(302 336)"><circle r="30" fill="#FFFFFF" stroke="#D9D4EA" stroke-width="2"/><circle r="24" fill="#7E57C2"/><path d="M-1.799999999999999 -10.0 Q-13.8 -8.8 -13.8 3.2 A6.0 6.0 0 1 0 -1.799999999999999 3.2 A6.0 6.0 0 1 0 -13.56 2" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M3.0 -9.52 H15.0 L7.080000000000002 9.2" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(214 392)"><circle r="24" fill="#FFFFFF" stroke="#D9D4EA" stroke-width="2"/><path d="M0.0 -16.0 L4.2 -5.8 L15.2 -4.9 L6.8 2.2 L9.4 12.9 L0.0 7.2 L-9.4 12.9 L-6.8 2.2 L-15.2 -4.9 L-4.2 -5.8Z" fill="#FFD54F"/></g></g></svg>

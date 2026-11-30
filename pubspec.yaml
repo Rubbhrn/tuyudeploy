@@ -1,0 +1,88 @@
+name: tuyu
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.13.4
+
+dependencies:
+  characters: ^1.4.1
+  drift: ^2.35.3
+  drift_flutter: ^0.3.1
+  flutter:
+    sdk: flutter
+  audioplayers: ^6.0.0
+  shared_preferences: ^2.5.6
+  sqlite3: ^3.9.0
+  supabase_flutter: ^2.18.3
+  connectivity_plus: ^7.3.2
+  uuid: ^4.6.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  drift_dev: ^2.35.2
+  build_runner: ^2.17.1
+  http: ^1.6.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/data/game_question_bank.json
+    - assets/data/proverbs.json
+    - assets/images/emociones/png/
+    - assets/images/emociones/svg/
+    - assets/images/mascotas_registro/png/
+    - assets/images/mascotas_registro/svg/
+    - assets/images/mascotas/Capibara/
+    - assets/images/mascotas/Castor/
+    - assets/images/mascotas/Conejo/
+    - assets/images/mascotas/Gato/
+    - assets/images/mascotas/Koala/
+    - assets/images/mascotas/Leon/
+    - assets/images/mascotas/Mapache/
+    - assets/images/mascotas/Oso/
+    - assets/images/mascotas/OsoPanda/
+    - assets/images/mascotas/Perro/
+    - assets/images/mascotas/Pinguino/
+    - assets/images/mascotas/Rana/
+    - assets/images/mascotas/tortuga/
+    - assets/images/mascotas/Zorro/
+    - assets/audio/
+    - assets/images/accesorios/cabeza/png/
+    - assets/images/accesorios/cabeza/puesto/
+    - assets/images/accesorios/gafas/png/
+    - assets/images/accesorios/gafas/puesto/
+    - assets/images/accesorios/cuello/png/
+    - assets/images/accesorios/cuello/puesto/
+    - assets/images/accesorios/ropa/png/
+    - assets/images/accesorios/ropa/puesto/
+    - assets/images/accesorios/relojes/png/
+    - assets/images/accesorios/relojes/puesto/
+    - assets/images/accesorios/pegatinas/png/
+    - assets/images/accesorios/pegatinas/puesto/
+    - assets/images/accesorios/fondos/png/
+    - assets/images/accesorios/fondos/escena/
+  fonts:
+    - family: Nunito
+      fonts:
+        - asset: assets/fonts/Nunito.ttf
+    - family: Fredoka
+      fonts:
+        - asset: assets/fonts/Fredoka.ttf
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/icon/logo.png"
+  adaptive_icon_background: "#F7F8E8"
+  adaptive_icon_foreground: "assets/icon/logo.png"
+  min_sdk_android: 21
+  web:
+    generate: true
+    image_path: "assets/icon/logo.png"
+    background_color: "#F7F8E8"
+    theme_color: "#F7F8E8"
+

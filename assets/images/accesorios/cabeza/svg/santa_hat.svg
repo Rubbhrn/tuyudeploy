@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 584" width="512" height="584"><defs>
+<clipPath id="nohead"><path clip-rule="evenodd" d="M-200 -200 H800 V800 H-200Z
+ M135 178 a121 107 0 1 0 242 0
+ a121 107 0 1 0 -242 0Z"/></clipPath>
+<clipPath id="hem"><rect x="0" y="0" width="512" height="400"/></clipPath>
+<clipPath id="torso"><path d="M200 262 C186 290 182 330 182 362 C182 402 212 424 256 424 C300 424 330 402 330 362 C330 330 326 290 312 262Z"/></clipPath>
+<linearGradient id="gx" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E35454"/><stop offset=".55" stop-color="#C62828"/><stop offset="1" stop-color="#981B1B"/></linearGradient></defs><g transform="translate(0 70)"><path d="M184 104 Q190 24 282 30 Q352 40 372 118 Q350 92 320 74 Q332 92 330 104Z" fill="url(#gx)" stroke="#6B1010" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" /><circle cx="372" cy="122" r="18" fill="#FFFFFF" stroke="#C9C3D6" stroke-width="5"/><path d="M170 100 Q256 78 342 100 Q348 116 338 122 Q256 104 174 122 Q164 116 170 100Z" fill="#FFFFFF" stroke="#C9C3D6" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" /></g></svg>

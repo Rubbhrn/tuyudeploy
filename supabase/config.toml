@@ -1,0 +1,29 @@
+project_id = "tuyu"
+
+[api]
+enabled = true
+schemas = ["public", "graphql_public"]
+extra_search_path = ["public", "extensions"]
+
+[auth]
+enabled = true
+site_url = "http://127.0.0.1:3000"
+enable_signup = false
+enable_anonymous_sign_ins = true
+
+[auth.rate_limit]
+# Supabase Auth applies this anonymous sign-in quota by IP (not to the Edge Function).
+anonymous_users = 30
+
+[functions.redeem-teacher-code]
+verify_jwt = true
+
+[functions.generate-monthly-report]
+verify_jwt = false
+static_files = ["./functions/generate-monthly-report/fonts/*.ttf"]
+
+[functions.send-monthly-report]
+verify_jwt = false
+
+[functions.send-sos-message]
+verify_jwt = true

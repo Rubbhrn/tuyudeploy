@@ -1,0 +1,3956 @@
+[
+    {
+        "id":  "306a72ac510eeec698e7fb1ad9ecbf61e105e406ec8ce8ceaf708a6140a7121a",
+        "gameId":  "mirror",
+        "emotion":  "Alegría",
+        "schoolStage":  "all",
+        "prompt":  "¿Qué emoción muestra una gran sonrisa?",
+        "correctAnswer":  "Alegría",
+        "incorrectAnswers":  [
+                                 "Vergüenza",
+                                 "Tristeza",
+                                 "Miedo"
+                             ],
+        "displayOrder":  0,
+        "enabled":  true
+    },
+    {
+        "id":  "5308c954accefd665a6962005f699af8e69a29da27abe60f7784c58eff667263",
+        "gameId":  "mirror",
+        "emotion":  "Tristeza",
+        "schoolStage":  "all",
+        "prompt":  "¿Cómo puede sentirse alguien que echa de menos a su familia?",
+        "correctAnswer":  "Tristeza",
+        "incorrectAnswers":  [
+                                 "Alegría",
+                                 "Asco",
+                                 "Aburrimiento"
+                             ],
+        "displayOrder":  1,
+        "enabled":  true
+    },
+    {
+        "id":  "83a07642b35705856dd131359eb29872e1fa6eb9353bb67d3e6cf5ede9a9164a",
+        "gameId":  "mirror",
+        "emotion":  "Miedo",
+        "schoolStage":  "all",
+        "prompt":  "¿Qué emoción te avisa de un posible peligro?",
+        "correctAnswer":  "Miedo",
+        "incorrectAnswers":  [
+                                 "Furia",
+                                 "Envidia",
+                                 "Vergüenza"
+                             ],
+        "displayOrder":  2,
+        "enabled":  true
+    },
+    {
+        "id":  "bc5b1eaba69a7765e9f77cf63c88af5e33968cb1c0881bed7b3e6c24dbeb366b",
+        "gameId":  "mirror",
+        "emotion":  "Alegría",
+        "schoolStage":  "all",
+        "prompt":  "Te regalan algo que querías mucho. ¿Qué puedes sentir?",
+        "correctAnswer":  "Alegría",
+        "incorrectAnswers":  [
+                                 "Ansiedad",
+                                 "Asco",
+                                 "Vergüenza"
+                             ],
+        "displayOrder":  3,
+        "enabled":  true
+    },
+    {
+        "id":  "1622ae72072a32bfdd02ed0931ca9d5d31e8a24bcfb8f4de8bbfd5296b129e62",
+        "gameId":  "mirror",
+        "emotion":  "Tristeza",
+        "schoolStage":  "all",
+        "prompt":  "Se rompe tu juguete favorito y te dan ganas de llorar. ¿Qué sientes?",
+        "correctAnswer":  "Tristeza",
+        "incorrectAnswers":  [
+                                 "Miedo",
+                                 "Envidia",
+                                 "Aburrimiento"
+                             ],
+        "displayOrder":  4,
+        "enabled":  true
+    },
+    {
+        "id":  "4d0f7f254e90bbbbfbe47e9fea9f5fd1c371d785b5c4a2f73ba7aec8b0006315",
+        "gameId":  "mirror",
+        "emotion":  "Furia",
+        "schoolStage":  "all",
+        "prompt":  "Alguien se cuela en tu turno y protestas con fuerza. ¿Qué emoción aparece?",
+        "correctAnswer":  "Furia",
+        "incorrectAnswers":  [
+                                 "Alegría",
+                                 "Ansiedad",
+                                 "Aburrimiento"
+                             ],
+        "displayOrder":  5,
+        "enabled":  true
+    },
+    {
+        "id":  "f72aef2922212f5463661e9180578d72f3beab643963aee427fe3defad700842",
+        "gameId":  "mirror",
+        "emotion":  "Miedo",
+        "schoolStage":  "all",
+        "prompt":  "Vas a un lugar nuevo y no sabes qué pasará. ¿Qué podrías sentir?",
+        "correctAnswer":  "Miedo",
+        "incorrectAnswers":  [
+                                 "Alegría",
+                                 "Envidia",
+                                 "Asco"
+                             ],
+        "displayOrder":  6,
+        "enabled":  true
+    },
+    {
+        "id":  "5c11ab28fc1f97c5b0db61ab7144cbc3c7fd24240ecfe6346aecc38a27bb6be7",
+        "gameId":  "mirror",
+        "emotion":  "Asco",
+        "schoolStage":  "all",
+        "prompt":  "Un olor muy desagradable te hace apartarte. ¿Qué emoción notas?",
+        "correctAnswer":  "Asco",
+        "incorrectAnswers":  [
+                                 "Tristeza",
+                                 "Vergüenza",
+                                 "Alegría"
+                             ],
+        "displayOrder":  7,
+        "enabled":  true
+    },
+    {
+        "id":  "cc546a28588276ebc83eebb191022744a35c7f92782db22ebaf5e0ae8ca6ddd4",
+        "gameId":  "mirror",
+        "emotion":  "Ansiedad",
+        "schoolStage":  "all",
+        "prompt":  "Mañana tienes una prueba importante y estás inquieto. ¿Qué sientes?",
+        "correctAnswer":  "Ansiedad",
+        "incorrectAnswers":  [
+                                 "Alegría",
+                                 "Miedo",
+                                 "Aburrimiento"
+                             ],
+        "displayOrder":  8,
+        "enabled":  true
+    },
+    {
+        "id":  "e61cd781c816dcdc211f3e2aa3b074ccef5578ec57f95e0298a4c03c68044d7b",
+        "gameId":  "mirror",
+        "emotion":  "Envidia",
+        "schoolStage":  "all",
+        "prompt":  "Tu amigo recibe el premio que tú querías. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Envidia",
+        "incorrectAnswers":  [
+                                 "Alegría",
+                                 "Asco",
+                                 "Miedo"
+                             ],
+        "displayOrder":  9,
+        "enabled":  true
+    },
+    {
+        "id":  "f84629ba9e8ce7d5889a881e6ded816018a7b67465eac6f8024ad330e4feb907",
+        "gameId":  "mirror",
+        "emotion":  "Vergüenza",
+        "schoolStage":  "all",
+        "prompt":  "Te equivocas al leer delante de la clase y notas la cara caliente. ¿Qué sientes?",
+        "correctAnswer":  "Vergüenza",
+        "incorrectAnswers":  [
+                                 "Tristeza",
+                                 "Miedo",
+                                 "Aburrimiento"
+                             ],
+        "displayOrder":  10,
+        "enabled":  true
+    },
+    {
+        "id":  "f034b128d52131063e189190b3c7de3c175a7b636465875e47eb1f32eb703d7f",
+        "gameId":  "mirror",
+        "emotion":  "Aburrimiento",
+        "schoolStage":  "all",
+        "prompt":  "Llevas mucho rato esperando y nada te entretiene. ¿Qué puedes sentir?",
+        "correctAnswer":  "Aburrimiento",
+        "incorrectAnswers":  [
+                                 "Ansiedad",
+                                 "Alegría",
+                                 "Furia"
+                             ],
+        "displayOrder":  11,
+        "enabled":  true
+    },
+    {
+        "id":  "47c84e790fac85f65916b3a74b3fe94a08ad50bd649ffc5df23c8999f509bbbc",
+        "gameId":  "detective",
+        "emotion":  "Tristeza",
+        "schoolStage":  "all",
+        "prompt":  "A Ana no la invitan a jugar y se queda sola. ¿Cómo puede sentirse?",
+        "correctAnswer":  "Tristeza",
+        "incorrectAnswers":  [
+                                 "Alegría",
+                                 "Asco",
+                                 "Aburrimiento"
+                             ],
+        "displayOrder":  0,
+        "enabled":  true
+    },
+    {
+        "id":  "5378db7768f72ce4da3d7f0eaa772aea5695f868461f7cb1d3ef863cb35d6156",
+        "gameId":  "detective",
+        "emotion":  "Furia",
+        "schoolStage":  "all",
+        "prompt":  "A Pablo le esconden la merienda a propósito. ¿Qué puede sentir?",
+        "correctAnswer":  "Furia",
+        "incorrectAnswers":  [
+                                 "Alegría",
+                                 "Vergüenza",
+                                 "Envidia"
+                             ],
+        "displayOrder":  1,
+        "enabled":  true
+    },
+    {
+        "id":  "6dd30f4ddeeab32d006e0d18f0ec0ea9ba7e95aed0f1af249613b294fcaab993",
+        "gameId":  "detective",
+        "emotion":  "Ansiedad",
+        "schoolStage":  "all",
+        "prompt":  "Sam tiene una excursión mañana y siente mariposas en la tripa. ¿Qué emoción es?",
+        "correctAnswer":  "Ansiedad",
+        "incorrectAnswers":  [
+                                 "Miedo",
+                                 "Tristeza",
+                                 "Asco"
+                             ],
+        "displayOrder":  2,
+        "enabled":  true
+    },
+    {
+        "id":  "600bbd889a9ac9eeb13c11a7f47e48edb307955d9b443b4edeb7c4aa55ced2c4",
+        "gameId":  "detective",
+        "emotion":  "Miedo",
+        "schoolStage":  "all",
+        "prompt":  "Lucía oye un ruido fuerte en una habitación oscura. ¿Qué puede sentir?",
+        "correctAnswer":  "Miedo",
+        "incorrectAnswers":  [
+                                 "Alegría",
+                                 "Aburrimiento",
+                                 "Envidia"
+                             ],
+        "displayOrder":  3,
+        "enabled":  true
+    },
+    {
+        "id":  "4288df4b2ef44e65467dac8e533e26bb23a6989d1554c2245b765d92d407c212",
+        "gameId":  "detective",
+        "emotion":  "Asco",
+        "schoolStage":  "all",
+        "prompt":  "A Marcos le sirven una comida con un olor que le desagrada. ¿Qué siente?",
+        "correctAnswer":  "Asco",
+        "incorrectAnswers":  [
+                                 "Tristeza",
+                                 "Alegría",
+                                 "Vergüenza"
+                             ],
+        "displayOrder":  4,
+        "enabled":  true
+    },
+    {
+        "id":  "e8adda3aba8c76d7c5f851438d552375e1a8b05a3dcb81501e1e0731b01c1535",
+        "gameId":  "detective",
+        "emotion":  "Envidia",
+        "schoolStage":  "all",
+        "prompt":  "Vera ve que su compañero tiene el juguete que ella quería. ¿Qué podría sentir?",
+        "correctAnswer":  "Envidia",
+        "incorrectAnswers":  [
+                                 "Alegría",
+                                 "Miedo",
+                                 "Aburrimiento"
+                             ],
+        "displayOrder":  5,
+        "enabled":  true
+    },
+    {
+        "id":  "2f4dd8bfa7883c8272cbe9b3335d2025b94d9af51512cb8dee55119ddc128eef",
+        "gameId":  "detective",
+        "emotion":  "Vergüenza",
+        "schoolStage":  "all",
+        "prompt":  "Leo se equivoca en una respuesta y todos le miran. ¿Qué podría sentir?",
+        "correctAnswer":  "Vergüenza",
+        "incorrectAnswers":  [
+                                 "Furia",
+                                 "Alegría",
+                                 "Asco"
+                             ],
+        "displayOrder":  6,
+        "enabled":  true
+    },
+    {
+        "id":  "a35192971974584d140457e47091a41ef5a3c04dcd8c3b869316e46e57d11a4d",
+        "gameId":  "detective",
+        "emotion":  "Aburrimiento",
+        "schoolStage":  "all",
+        "prompt":  "Nora lleva mucho tiempo esperando sin nada que hacer. ¿Qué siente?",
+        "correctAnswer":  "Aburrimiento",
+        "incorrectAnswers":  [
+                                 "Ansiedad",
+                                 "Tristeza",
+                                 "Miedo"
+                             ],
+        "displayOrder":  7,
+        "enabled":  true
+    },
+    {
+        "id":  "129f7b6fc09de5e559833fa8b8ebaf2ed084f46c1b100fd51dfd5f4d30f58d77",
+        "gameId":  "detective",
+        "emotion":  "Alegría",
+        "schoolStage":  "all",
+        "prompt":  "A Julia le dan una buena noticia que esperaba. ¿Cómo se siente?",
+        "correctAnswer":  "Alegría",
+        "incorrectAnswers":  [
+                                 "Tristeza",
+                                 "Ansiedad",
+                                 "Envidia"
+                             ],
+        "displayOrder":  8,
+        "enabled":  true
+    },
+    {
+        "id":  "39dd7327dd58b049ac3911c28767babf06e82998ed86e7734b54b84b87941cbb",
+        "gameId":  "detective",
+        "emotion":  "Tristeza",
+        "schoolStage":  "all",
+        "prompt":  "A Dani se le pierde un recuerdo importante. ¿Qué emoción puede aparecer?",
+        "correctAnswer":  "Tristeza",
+        "incorrectAnswers":  [
+                                 "Alegría",
+                                 "Furia",
+                                 "Aburrimiento"
+                             ],
+        "displayOrder":  9,
+        "enabled":  true
+    },
+    {
+        "id":  "a0251ed67ddb97082ab94199924d39b9fbeade58e4144c7e4ad6e01714ebc80a",
+        "gameId":  "detective",
+        "emotion":  "Furia",
+        "schoolStage":  "all",
+        "prompt":  "A un compañero le rompen su dibujo sin permiso. ¿Qué podría sentir?",
+        "correctAnswer":  "Furia",
+        "incorrectAnswers":  [
+                                 "Asco",
+                                 "Ansiedad",
+                                 "Aburrimiento"
+                             ],
+        "displayOrder":  10,
+        "enabled":  true
+    },
+    {
+        "id":  "e68016d7e00c83697a71de2b4016add3fcad106b0c7eeced6627a75747a0437c",
+        "gameId":  "detective",
+        "emotion":  "Miedo",
+        "schoolStage":  "all",
+        "prompt":  "Una niña no encuentra a su familia por un momento en un sitio nuevo. ¿Qué siente?",
+        "correctAnswer":  "Miedo",
+        "incorrectAnswers":  [
+                                 "Vergüenza",
+                                 "Envidia",
+                                 "Alegría"
+                             ],
+        "displayOrder":  11,
+        "enabled":  true
+    },
+    {
+        "id":  "95dd64bdf4920d94d60d1862704c440ba4c8af9134c1bfa338a73d5f652b63e4",
+        "gameId":  "challenge",
+        "emotion":  "Alegría",
+        "schoolStage":  "lower",
+        "prompt":  "Te invitan a jugar. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Alegría",
+        "incorrectAnswers":  [
+                                 "Furia",
+                                 "Ansiedad",
+                                 "Vergüenza"
+                             ],
+        "displayOrder":  0,
+        "enabled":  true
+    },
+    {
+        "id":  "b99477e16a225f887fc4b358cf0cd6d9f31db3b11b2abeda21838d1fbc34efb9",
+        "gameId":  "challenge",
+        "emotion":  "Alegría",
+        "schoolStage":  "upper",
+        "prompt":  "Te invitan a jugar. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Alegría",
+        "incorrectAnswers":  [
+                                 "Furia",
+                                 "Ansiedad",
+                                 "Vergüenza"
+                             ],
+        "displayOrder":  1,
+        "enabled":  true
+    },
+    {
+        "id":  "9d85626f40e2340d2d3e63326594095db783f4a275932e887be46cddf0c89a12",
+        "gameId":  "challenge",
+        "emotion":  "Alegría",
+        "schoolStage":  "lower",
+        "prompt":  "Recibes una buena noticia. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Alegría",
+        "incorrectAnswers":  [
+                                 "Furia",
+                                 "Ansiedad",
+                                 "Vergüenza"
+                             ],
+        "displayOrder":  2,
+        "enabled":  true
+    },
+    {
+        "id":  "61fde1e33100768a02f8703c9f0c8461eae6f7ff0f761c8bf09634c59be84283",
+        "gameId":  "challenge",
+        "emotion":  "Alegría",
+        "schoolStage":  "upper",
+        "prompt":  "Recibes una buena noticia. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Alegría",
+        "incorrectAnswers":  [
+                                 "Furia",
+                                 "Ansiedad",
+                                 "Vergüenza"
+                             ],
+        "displayOrder":  3,
+        "enabled":  true
+    },
+    {
+        "id":  "2f0c732b3672883b2e9590e732d108acebf5be63f88895b5a766c8ba2228e73c",
+        "gameId":  "challenge",
+        "emotion":  "Alegría",
+        "schoolStage":  "lower",
+        "prompt":  "Terminas algo difícil. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Alegría",
+        "incorrectAnswers":  [
+                                 "Furia",
+                                 "Ansiedad",
+                                 "Vergüenza"
+                             ],
+        "displayOrder":  4,
+        "enabled":  true
+    },
+    {
+        "id":  "56305a410d283d486a68e3d385c17b5af241e21f2bf0f95ba320b80c9ee24272",
+        "gameId":  "challenge",
+        "emotion":  "Alegría",
+        "schoolStage":  "upper",
+        "prompt":  "Terminas algo difícil. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Alegría",
+        "incorrectAnswers":  [
+                                 "Furia",
+                                 "Ansiedad",
+                                 "Vergüenza"
+                             ],
+        "displayOrder":  5,
+        "enabled":  true
+    },
+    {
+        "id":  "319eabc465f3ea88c67d10d7e6e0fbbfac7048c63ee3e08243c97cbb8144b011",
+        "gameId":  "challenge",
+        "emotion":  "Alegría",
+        "schoolStage":  "lower",
+        "prompt":  "Ves a alguien que querías. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Alegría",
+        "incorrectAnswers":  [
+                                 "Furia",
+                                 "Ansiedad",
+                                 "Vergüenza"
+                             ],
+        "displayOrder":  6,
+        "enabled":  true
+    },
+    {
+        "id":  "a75ea439bdc95ef68798da4b55e372f6cbc27a2d2db477872da08d3993bdfcce",
+        "gameId":  "challenge",
+        "emotion":  "Alegría",
+        "schoolStage":  "upper",
+        "prompt":  "Ves a alguien que querías. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Alegría",
+        "incorrectAnswers":  [
+                                 "Furia",
+                                 "Ansiedad",
+                                 "Vergüenza"
+                             ],
+        "displayOrder":  7,
+        "enabled":  true
+    },
+    {
+        "id":  "a680b4a4d1ee700698adfa4945b05c7c83ec1f04995cfc4d635b822d4c549b27",
+        "gameId":  "challenge",
+        "emotion":  "Alegría",
+        "schoolStage":  "lower",
+        "prompt":  "Compartes una tarde divertida. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Alegría",
+        "incorrectAnswers":  [
+                                 "Furia",
+                                 "Ansiedad",
+                                 "Vergüenza"
+                             ],
+        "displayOrder":  8,
+        "enabled":  true
+    },
+    {
+        "id":  "d2bc84f8f1449aa1ca834f0b42317c06643dc8844bbd6e139a7f02c62da52830",
+        "gameId":  "challenge",
+        "emotion":  "Alegría",
+        "schoolStage":  "upper",
+        "prompt":  "Compartes una tarde divertida. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Alegría",
+        "incorrectAnswers":  [
+                                 "Furia",
+                                 "Ansiedad",
+                                 "Vergüenza"
+                             ],
+        "displayOrder":  9,
+        "enabled":  true
+    },
+    {
+        "id":  "ff8c40cf562687f5a1239d8bc61e0fd0da9c5f8377f7fc7d31caaa153ba633fc",
+        "gameId":  "challenge",
+        "emotion":  "Alegría",
+        "schoolStage":  "lower",
+        "prompt":  "Preparas una sorpresa para alguien querido. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Alegría",
+        "incorrectAnswers":  [
+                                 "Furia",
+                                 "Ansiedad",
+                                 "Vergüenza"
+                             ],
+        "displayOrder":  10,
+        "enabled":  true
+    },
+    {
+        "id":  "727018bbedf23ffd2f9a104f408c818503f08ac66baee0b82edd5ce2447a8525",
+        "gameId":  "challenge",
+        "emotion":  "Alegría",
+        "schoolStage":  "upper",
+        "prompt":  "Preparas una sorpresa para alguien querido. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Alegría",
+        "incorrectAnswers":  [
+                                 "Furia",
+                                 "Ansiedad",
+                                 "Vergüenza"
+                             ],
+        "displayOrder":  11,
+        "enabled":  true
+    },
+    {
+        "id":  "bfabf522d40f4b3cbadc2693201df7b6b35dd0052416e353ff465ba4a9304d53",
+        "gameId":  "challenge",
+        "emotion":  "Alegría",
+        "schoolStage":  "lower",
+        "prompt":  "Tu equipo gana un partido juntos. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Alegría",
+        "incorrectAnswers":  [
+                                 "Furia",
+                                 "Ansiedad",
+                                 "Vergüenza"
+                             ],
+        "displayOrder":  12,
+        "enabled":  true
+    },
+    {
+        "id":  "a061b67cdea9d10da5c32991f480bca1bcaa14c2e5b4411903a48b623ba86318",
+        "gameId":  "challenge",
+        "emotion":  "Alegría",
+        "schoolStage":  "upper",
+        "prompt":  "Tu equipo gana un partido juntos. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Alegría",
+        "incorrectAnswers":  [
+                                 "Furia",
+                                 "Ansiedad",
+                                 "Vergüenza"
+                             ],
+        "displayOrder":  13,
+        "enabled":  true
+    },
+    {
+        "id":  "b020bf5d18c4fcf97306447931fb665fb20df52b491993ac206f1f22a6d43aea",
+        "gameId":  "challenge",
+        "emotion":  "Alegría",
+        "schoolStage":  "lower",
+        "prompt":  "Aprendes a hacer algo que te gusta. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Alegría",
+        "incorrectAnswers":  [
+                                 "Furia",
+                                 "Ansiedad",
+                                 "Vergüenza"
+                             ],
+        "displayOrder":  14,
+        "enabled":  true
+    },
+    {
+        "id":  "3b469dad2c297bc5b21123b0430d110a61f6143d3ec728baeacdff8f36a77b32",
+        "gameId":  "challenge",
+        "emotion":  "Alegría",
+        "schoolStage":  "upper",
+        "prompt":  "Aprendes a hacer algo que te gusta. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Alegría",
+        "incorrectAnswers":  [
+                                 "Furia",
+                                 "Ansiedad",
+                                 "Vergüenza"
+                             ],
+        "displayOrder":  15,
+        "enabled":  true
+    },
+    {
+        "id":  "26cb55bd7b3e6f9846a86f14cc5a61b37134f320e67c4790ab9646cd53964bff",
+        "gameId":  "challenge",
+        "emotion":  "Alegría",
+        "schoolStage":  "lower",
+        "prompt":  "Alguien te invita a jugar. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Alegría",
+        "incorrectAnswers":  [
+                                 "Furia",
+                                 "Ansiedad",
+                                 "Vergüenza"
+                             ],
+        "displayOrder":  16,
+        "enabled":  true
+    },
+    {
+        "id":  "19c3e92b7a5930a2e15b696e0fb1aaafdccee3f1af5ca6d7a07bfb44e8b8f6dd",
+        "gameId":  "challenge",
+        "emotion":  "Alegría",
+        "schoolStage":  "upper",
+        "prompt":  "Alguien te invita a jugar. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Alegría",
+        "incorrectAnswers":  [
+                                 "Furia",
+                                 "Ansiedad",
+                                 "Vergüenza"
+                             ],
+        "displayOrder":  17,
+        "enabled":  true
+    },
+    {
+        "id":  "fbf3b2041c504f72a9ea4bbb57a69b23b5dcbcf18982745a5d68ca35b450ced2",
+        "gameId":  "challenge",
+        "emotion":  "Alegría",
+        "schoolStage":  "lower",
+        "prompt":  "Terminas un dibujo que te encanta. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Alegría",
+        "incorrectAnswers":  [
+                                 "Furia",
+                                 "Ansiedad",
+                                 "Vergüenza"
+                             ],
+        "displayOrder":  18,
+        "enabled":  true
+    },
+    {
+        "id":  "4164ed32199bc99497205a8cd66fb92f83d4a089bb6fcb4f0aef155fe6b67ae6",
+        "gameId":  "challenge",
+        "emotion":  "Alegría",
+        "schoolStage":  "upper",
+        "prompt":  "Terminas un dibujo que te encanta. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Alegría",
+        "incorrectAnswers":  [
+                                 "Furia",
+                                 "Ansiedad",
+                                 "Vergüenza"
+                             ],
+        "displayOrder":  19,
+        "enabled":  true
+    },
+    {
+        "id":  "6fa517c992d42c3520760f9d8114d7feef8f5d67ec62f4bfd49dfe8e1878d6f4",
+        "gameId":  "challenge",
+        "emotion":  "Alegría",
+        "schoolStage":  "lower",
+        "prompt":  "Ayudas a organizar una fiesta. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Alegría",
+        "incorrectAnswers":  [
+                                 "Furia",
+                                 "Ansiedad",
+                                 "Vergüenza"
+                             ],
+        "displayOrder":  20,
+        "enabled":  true
+    },
+    {
+        "id":  "74b1b6d695f68fca5fbe558545acfd191c27d7e4b60ac5ce318eff43f2aef76a",
+        "gameId":  "challenge",
+        "emotion":  "Alegría",
+        "schoolStage":  "upper",
+        "prompt":  "Ayudas a organizar una fiesta. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Alegría",
+        "incorrectAnswers":  [
+                                 "Furia",
+                                 "Ansiedad",
+                                 "Vergüenza"
+                             ],
+        "displayOrder":  21,
+        "enabled":  true
+    },
+    {
+        "id":  "a5fcf0deec0b825b18f1a1af916fa13370bf608252084f9d69d1f28980815016",
+        "gameId":  "challenge",
+        "emotion":  "Tristeza",
+        "schoolStage":  "lower",
+        "prompt":  "Tu mejor amigo se marcha. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Tristeza",
+        "incorrectAnswers":  [
+                                 "Miedo",
+                                 "Envidia",
+                                 "Aburrimiento"
+                             ],
+        "displayOrder":  22,
+        "enabled":  true
+    },
+    {
+        "id":  "3190bde6d5fab0405a7bf9f6ae2fb06544161769afd4dd4946a7544c7f9e7621",
+        "gameId":  "challenge",
+        "emotion":  "Tristeza",
+        "schoolStage":  "upper",
+        "prompt":  "Tu mejor amigo se marcha. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Tristeza",
+        "incorrectAnswers":  [
+                                 "Miedo",
+                                 "Envidia",
+                                 "Aburrimiento"
+                             ],
+        "displayOrder":  23,
+        "enabled":  true
+    },
+    {
+        "id":  "f19e020cb229f7c44069d70fa34b3dda9f379c4bf221e389580e6a9f26a1bd34",
+        "gameId":  "challenge",
+        "emotion":  "Tristeza",
+        "schoolStage":  "lower",
+        "prompt":  "Pierdes algo especial. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Tristeza",
+        "incorrectAnswers":  [
+                                 "Miedo",
+                                 "Envidia",
+                                 "Aburrimiento"
+                             ],
+        "displayOrder":  24,
+        "enabled":  true
+    },
+    {
+        "id":  "99b5f474b51a8adbd3bb174afe42a584cd29724c07712328b709957197597b97",
+        "gameId":  "challenge",
+        "emotion":  "Tristeza",
+        "schoolStage":  "upper",
+        "prompt":  "Pierdes algo especial. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Tristeza",
+        "incorrectAnswers":  [
+                                 "Miedo",
+                                 "Envidia",
+                                 "Aburrimiento"
+                             ],
+        "displayOrder":  25,
+        "enabled":  true
+    },
+    {
+        "id":  "ccb65751e07264e6b67d22ac25d417bea86402ddc29957ea99153497eaa27728",
+        "gameId":  "challenge",
+        "emotion":  "Tristeza",
+        "schoolStage":  "lower",
+        "prompt":  "Un plan que esperabas se cancela. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Tristeza",
+        "incorrectAnswers":  [
+                                 "Miedo",
+                                 "Envidia",
+                                 "Aburrimiento"
+                             ],
+        "displayOrder":  26,
+        "enabled":  true
+    },
+    {
+        "id":  "71255f66cc8e5ee0216cf6e4f30dcdcb9fa20cbb5d31daef79e3b3cff3eab463",
+        "gameId":  "challenge",
+        "emotion":  "Tristeza",
+        "schoolStage":  "upper",
+        "prompt":  "Un plan que esperabas se cancela. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Tristeza",
+        "incorrectAnswers":  [
+                                 "Miedo",
+                                 "Envidia",
+                                 "Aburrimiento"
+                             ],
+        "displayOrder":  27,
+        "enabled":  true
+    },
+    {
+        "id":  "3037984a94141c742b11c7fc8b0d86df9395b4b22cf679ae9ed4eb4e6b719189",
+        "gameId":  "challenge",
+        "emotion":  "Tristeza",
+        "schoolStage":  "lower",
+        "prompt":  "Tu mascota está enferma. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Tristeza",
+        "incorrectAnswers":  [
+                                 "Miedo",
+                                 "Envidia",
+                                 "Aburrimiento"
+                             ],
+        "displayOrder":  28,
+        "enabled":  true
+    },
+    {
+        "id":  "b88f3af990edcc889260caad2e9e0cf3af750124ae97fcdae4216eda685b1e24",
+        "gameId":  "challenge",
+        "emotion":  "Tristeza",
+        "schoolStage":  "upper",
+        "prompt":  "Tu mascota está enferma. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Tristeza",
+        "incorrectAnswers":  [
+                                 "Miedo",
+                                 "Envidia",
+                                 "Aburrimiento"
+                             ],
+        "displayOrder":  29,
+        "enabled":  true
+    },
+    {
+        "id":  "f2ff591f7064ca163fe2f398ce8c5fa8aef42210ec2e4dd6225a4cee3580b535",
+        "gameId":  "challenge",
+        "emotion":  "Tristeza",
+        "schoolStage":  "lower",
+        "prompt":  "Te sientes solo en el recreo. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Tristeza",
+        "incorrectAnswers":  [
+                                 "Miedo",
+                                 "Envidia",
+                                 "Aburrimiento"
+                             ],
+        "displayOrder":  30,
+        "enabled":  true
+    },
+    {
+        "id":  "5d7e815dbb1467cc6178aa69c86f0401d90c10068252277300f7ee95c4364577",
+        "gameId":  "challenge",
+        "emotion":  "Tristeza",
+        "schoolStage":  "upper",
+        "prompt":  "Te sientes solo en el recreo. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Tristeza",
+        "incorrectAnswers":  [
+                                 "Miedo",
+                                 "Envidia",
+                                 "Aburrimiento"
+                             ],
+        "displayOrder":  31,
+        "enabled":  true
+    },
+    {
+        "id":  "1de77247ebee8efa99347f737c922c80200496eb57ef839d9e454a3348a1f9f2",
+        "gameId":  "challenge",
+        "emotion":  "Tristeza",
+        "schoolStage":  "lower",
+        "prompt":  "Un amigo se muda a otra ciudad. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Tristeza",
+        "incorrectAnswers":  [
+                                 "Miedo",
+                                 "Envidia",
+                                 "Aburrimiento"
+                             ],
+        "displayOrder":  32,
+        "enabled":  true
+    },
+    {
+        "id":  "ad89363b91a9ae699e2cfc6c6f4adf9c83065e149cb13591d6bd7e25e2733c64",
+        "gameId":  "challenge",
+        "emotion":  "Tristeza",
+        "schoolStage":  "upper",
+        "prompt":  "Un amigo se muda a otra ciudad. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Tristeza",
+        "incorrectAnswers":  [
+                                 "Miedo",
+                                 "Envidia",
+                                 "Aburrimiento"
+                             ],
+        "displayOrder":  33,
+        "enabled":  true
+    },
+    {
+        "id":  "08d1139c7dbdcf2f02a56d1938e889f241c34214657ef986edd2ec295dbd4d71",
+        "gameId":  "challenge",
+        "emotion":  "Tristeza",
+        "schoolStage":  "lower",
+        "prompt":  "No puedes ver a alguien que echas de menos. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Tristeza",
+        "incorrectAnswers":  [
+                                 "Miedo",
+                                 "Envidia",
+                                 "Aburrimiento"
+                             ],
+        "displayOrder":  34,
+        "enabled":  true
+    },
+    {
+        "id":  "a2aebe48a1f7783150c45080fb3a9c30d4d81c6694a14682f881bc17e866d176",
+        "gameId":  "challenge",
+        "emotion":  "Tristeza",
+        "schoolStage":  "upper",
+        "prompt":  "No puedes ver a alguien que echas de menos. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Tristeza",
+        "incorrectAnswers":  [
+                                 "Miedo",
+                                 "Envidia",
+                                 "Aburrimiento"
+                             ],
+        "displayOrder":  35,
+        "enabled":  true
+    },
+    {
+        "id":  "aab347887a679bf609e592cb0b043200d8cd6a1d68b0a67757eb76735c9b960d",
+        "gameId":  "challenge",
+        "emotion":  "Tristeza",
+        "schoolStage":  "lower",
+        "prompt":  "Se cancela una visita que esperabas. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Tristeza",
+        "incorrectAnswers":  [
+                                 "Miedo",
+                                 "Envidia",
+                                 "Aburrimiento"
+                             ],
+        "displayOrder":  36,
+        "enabled":  true
+    },
+    {
+        "id":  "89192c581ec5c0a50518a8341add08ac371d8b76ff219ba596d23dff98306234",
+        "gameId":  "challenge",
+        "emotion":  "Tristeza",
+        "schoolStage":  "upper",
+        "prompt":  "Se cancela una visita que esperabas. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Tristeza",
+        "incorrectAnswers":  [
+                                 "Miedo",
+                                 "Envidia",
+                                 "Aburrimiento"
+                             ],
+        "displayOrder":  37,
+        "enabled":  true
+    },
+    {
+        "id":  "271d153e5489cc7dd66245b4decb8670e6aff246a9f04f6ece8e76a128166d23",
+        "gameId":  "challenge",
+        "emotion":  "Tristeza",
+        "schoolStage":  "lower",
+        "prompt":  "Tu planta o mascota necesita cuidados. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Tristeza",
+        "incorrectAnswers":  [
+                                 "Miedo",
+                                 "Envidia",
+                                 "Aburrimiento"
+                             ],
+        "displayOrder":  38,
+        "enabled":  true
+    },
+    {
+        "id":  "8732e07fc601400114bd179fa506dfc39a0e15dc632b3f2f24697a75d9f98ccd",
+        "gameId":  "challenge",
+        "emotion":  "Tristeza",
+        "schoolStage":  "upper",
+        "prompt":  "Tu planta o mascota necesita cuidados. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Tristeza",
+        "incorrectAnswers":  [
+                                 "Miedo",
+                                 "Envidia",
+                                 "Aburrimiento"
+                             ],
+        "displayOrder":  39,
+        "enabled":  true
+    },
+    {
+        "id":  "6d10d48d8c861d841c864c06f697f3b4f00a64bbaf90646052bfa020c497dabf",
+        "gameId":  "challenge",
+        "emotion":  "Tristeza",
+        "schoolStage":  "lower",
+        "prompt":  "Un recuerdo bonito te hace llorar. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Tristeza",
+        "incorrectAnswers":  [
+                                 "Miedo",
+                                 "Envidia",
+                                 "Aburrimiento"
+                             ],
+        "displayOrder":  40,
+        "enabled":  true
+    },
+    {
+        "id":  "7b79ca36d4ddcc7f0be35435d3851c9d31b17ae7c01e257f125ec4c6bdfc7695",
+        "gameId":  "challenge",
+        "emotion":  "Tristeza",
+        "schoolStage":  "upper",
+        "prompt":  "Un recuerdo bonito te hace llorar. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Tristeza",
+        "incorrectAnswers":  [
+                                 "Miedo",
+                                 "Envidia",
+                                 "Aburrimiento"
+                             ],
+        "displayOrder":  41,
+        "enabled":  true
+    },
+    {
+        "id":  "7703493c03ef9583ea0661e320f97880e0394b873d6100603d6675becd6e4b04",
+        "gameId":  "challenge",
+        "emotion":  "Tristeza",
+        "schoolStage":  "lower",
+        "prompt":  "Tu mejor amigo esta de viaje. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Tristeza",
+        "incorrectAnswers":  [
+                                 "Miedo",
+                                 "Envidia",
+                                 "Aburrimiento"
+                             ],
+        "displayOrder":  42,
+        "enabled":  true
+    },
+    {
+        "id":  "3ae7bd1acb51c2e91e9ba23906095105ed39fbf105659c74f849589d67a9439c",
+        "gameId":  "challenge",
+        "emotion":  "Tristeza",
+        "schoolStage":  "upper",
+        "prompt":  "Tu mejor amigo esta de viaje. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Tristeza",
+        "incorrectAnswers":  [
+                                 "Miedo",
+                                 "Envidia",
+                                 "Aburrimiento"
+                             ],
+        "displayOrder":  43,
+        "enabled":  true
+    },
+    {
+        "id":  "7af3c9cef87c88c5e3872dbb745a2d911f08654fcc5f06c761f8f7b66122978b",
+        "gameId":  "challenge",
+        "emotion":  "Furia",
+        "schoolStage":  "lower",
+        "prompt":  "Rompen tu dibujo a propósito. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Furia",
+        "incorrectAnswers":  [
+                                 "Asco",
+                                 "Vergüenza",
+                                 "Alegría"
+                             ],
+        "displayOrder":  44,
+        "enabled":  true
+    },
+    {
+        "id":  "1de1fc7bf1513c852f99cee495a7aabb5f1c2d0478869f31b7cd3a07ab1596c5",
+        "gameId":  "challenge",
+        "emotion":  "Furia",
+        "schoolStage":  "upper",
+        "prompt":  "Rompen tu dibujo a propósito. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Furia",
+        "incorrectAnswers":  [
+                                 "Asco",
+                                 "Vergüenza",
+                                 "Alegría"
+                             ],
+        "displayOrder":  45,
+        "enabled":  true
+    },
+    {
+        "id":  "e95c98da4255ea1fdb63d28600f35d03821d8df00711d5bfcd38b7e5c07d8a3a",
+        "gameId":  "challenge",
+        "emotion":  "Furia",
+        "schoolStage":  "lower",
+        "prompt":  "No respetan tu turno. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Furia",
+        "incorrectAnswers":  [
+                                 "Asco",
+                                 "Vergüenza",
+                                 "Alegría"
+                             ],
+        "displayOrder":  46,
+        "enabled":  true
+    },
+    {
+        "id":  "7121e8d4233dcc02ba704839dd0f7e918aa89ac7c8b3bd6ca85a7f483e51af58",
+        "gameId":  "challenge",
+        "emotion":  "Furia",
+        "schoolStage":  "upper",
+        "prompt":  "No respetan tu turno. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Furia",
+        "incorrectAnswers":  [
+                                 "Asco",
+                                 "Vergüenza",
+                                 "Alegría"
+                             ],
+        "displayOrder":  47,
+        "enabled":  true
+    },
+    {
+        "id":  "54d012140b6038b3fe7d9ef63894de9f2b9019db092ae865929aa5af65a1ee73",
+        "gameId":  "challenge",
+        "emotion":  "Furia",
+        "schoolStage":  "lower",
+        "prompt":  "Te culpan de algo que no hiciste. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Furia",
+        "incorrectAnswers":  [
+                                 "Asco",
+                                 "Vergüenza",
+                                 "Alegría"
+                             ],
+        "displayOrder":  48,
+        "enabled":  true
+    },
+    {
+        "id":  "f254ea11f60e022efccd6740a1be6e52e5840c2b8285269e5e5487ffbcab6b7d",
+        "gameId":  "challenge",
+        "emotion":  "Furia",
+        "schoolStage":  "upper",
+        "prompt":  "Te culpan de algo que no hiciste. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Furia",
+        "incorrectAnswers":  [
+                                 "Asco",
+                                 "Vergüenza",
+                                 "Alegría"
+                             ],
+        "displayOrder":  49,
+        "enabled":  true
+    },
+    {
+        "id":  "463a9754237ea5f7cb19b10dbe0806d069388213219c12c1269bd9fdf10953ec",
+        "gameId":  "challenge",
+        "emotion":  "Furia",
+        "schoolStage":  "lower",
+        "prompt":  "Cambian una regla sin avisar. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Furia",
+        "incorrectAnswers":  [
+                                 "Asco",
+                                 "Vergüenza",
+                                 "Alegría"
+                             ],
+        "displayOrder":  50,
+        "enabled":  true
+    },
+    {
+        "id":  "69de251ccff9d51ab265233619e59bffff2f30bf08a7ae9c4e540c7a8cf39368",
+        "gameId":  "challenge",
+        "emotion":  "Furia",
+        "schoolStage":  "upper",
+        "prompt":  "Cambian una regla sin avisar. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Furia",
+        "incorrectAnswers":  [
+                                 "Asco",
+                                 "Vergüenza",
+                                 "Alegría"
+                             ],
+        "displayOrder":  51,
+        "enabled":  true
+    },
+    {
+        "id":  "4682d4cbea8af575a5178d528e4a68cc1b579998796900f9ca714287c9414f72",
+        "gameId":  "challenge",
+        "emotion":  "Furia",
+        "schoolStage":  "lower",
+        "prompt":  "Interrumpen tu turno varias veces. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Furia",
+        "incorrectAnswers":  [
+                                 "Asco",
+                                 "Vergüenza",
+                                 "Alegría"
+                             ],
+        "displayOrder":  52,
+        "enabled":  true
+    },
+    {
+        "id":  "4d02a64f83d1308e861bb46f5291a8514ff1754a5dc7e67bdf44eaf553b956e8",
+        "gameId":  "challenge",
+        "emotion":  "Furia",
+        "schoolStage":  "upper",
+        "prompt":  "Interrumpen tu turno varias veces. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Furia",
+        "incorrectAnswers":  [
+                                 "Asco",
+                                 "Vergüenza",
+                                 "Alegría"
+                             ],
+        "displayOrder":  53,
+        "enabled":  true
+    },
+    {
+        "id":  "442b1839becc8ef77beed07ef5024b6b2c14fa48bc1c2fe4ebf2dcaf2c88b155",
+        "gameId":  "challenge",
+        "emotion":  "Furia",
+        "schoolStage":  "lower",
+        "prompt":  "Alguien rompe algo que construiste. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Furia",
+        "incorrectAnswers":  [
+                                 "Asco",
+                                 "Vergüenza",
+                                 "Alegría"
+                             ],
+        "displayOrder":  54,
+        "enabled":  true
+    },
+    {
+        "id":  "f283eec55c29dc46671b832eef645a23a08796e6872128f2b1e400660b281ecd",
+        "gameId":  "challenge",
+        "emotion":  "Furia",
+        "schoolStage":  "upper",
+        "prompt":  "Alguien rompe algo que construiste. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Furia",
+        "incorrectAnswers":  [
+                                 "Asco",
+                                 "Vergüenza",
+                                 "Alegría"
+                             ],
+        "displayOrder":  55,
+        "enabled":  true
+    },
+    {
+        "id":  "8ea50f390705acbeba10e08669f8e90f8da9ddf535ea59b8fd08712bd90627a4",
+        "gameId":  "challenge",
+        "emotion":  "Furia",
+        "schoolStage":  "lower",
+        "prompt":  "No respetan un limite que explicaste. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Furia",
+        "incorrectAnswers":  [
+                                 "Asco",
+                                 "Vergüenza",
+                                 "Alegría"
+                             ],
+        "displayOrder":  56,
+        "enabled":  true
+    },
+    {
+        "id":  "0d1dc5d7e302d2c324370a1687c8a57c76bd0ba154bb2e857f577c658308ff55",
+        "gameId":  "challenge",
+        "emotion":  "Furia",
+        "schoolStage":  "upper",
+        "prompt":  "No respetan un limite que explicaste. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Furia",
+        "incorrectAnswers":  [
+                                 "Asco",
+                                 "Vergüenza",
+                                 "Alegría"
+                             ],
+        "displayOrder":  57,
+        "enabled":  true
+    },
+    {
+        "id":  "398aa6013820452aa9f784b184f3c8daa0041c650f4d44fd7f1e7f922313e270",
+        "gameId":  "challenge",
+        "emotion":  "Furia",
+        "schoolStage":  "lower",
+        "prompt":  "Te acusan de una travesura ajena. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Furia",
+        "incorrectAnswers":  [
+                                 "Asco",
+                                 "Vergüenza",
+                                 "Alegría"
+                             ],
+        "displayOrder":  58,
+        "enabled":  true
+    },
+    {
+        "id":  "d6d14ddcf6d4e38250c222e5d006e1beaddfd48ef12759c8f77098e8ee482b3d",
+        "gameId":  "challenge",
+        "emotion":  "Furia",
+        "schoolStage":  "upper",
+        "prompt":  "Te acusan de una travesura ajena. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Furia",
+        "incorrectAnswers":  [
+                                 "Asco",
+                                 "Vergüenza",
+                                 "Alegría"
+                             ],
+        "displayOrder":  59,
+        "enabled":  true
+    },
+    {
+        "id":  "9a9203b90e49d90be90f4922631b1f182ea2e568fd7afe3ed4c0f325619853b5",
+        "gameId":  "challenge",
+        "emotion":  "Furia",
+        "schoolStage":  "lower",
+        "prompt":  "Se rien de una idea tuya. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Furia",
+        "incorrectAnswers":  [
+                                 "Asco",
+                                 "Vergüenza",
+                                 "Alegría"
+                             ],
+        "displayOrder":  60,
+        "enabled":  true
+    },
+    {
+        "id":  "5e0b815674bc297030dd60f6f69ead489baaff36ade311289280f5dcaa283317",
+        "gameId":  "challenge",
+        "emotion":  "Furia",
+        "schoolStage":  "upper",
+        "prompt":  "Se rien de una idea tuya. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Furia",
+        "incorrectAnswers":  [
+                                 "Asco",
+                                 "Vergüenza",
+                                 "Alegría"
+                             ],
+        "displayOrder":  61,
+        "enabled":  true
+    },
+    {
+        "id":  "427a639057c7e0ccd869097620a3252c05d96275634372a874141baf588843c3",
+        "gameId":  "challenge",
+        "emotion":  "Furia",
+        "schoolStage":  "lower",
+        "prompt":  "No te dejan participar sin explicacion. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Furia",
+        "incorrectAnswers":  [
+                                 "Asco",
+                                 "Vergüenza",
+                                 "Alegría"
+                             ],
+        "displayOrder":  62,
+        "enabled":  true
+    },
+    {
+        "id":  "312066c71d581f954d05843e33bf9d395517ba0a8183a0b84f3f51f0bc2793d7",
+        "gameId":  "challenge",
+        "emotion":  "Furia",
+        "schoolStage":  "upper",
+        "prompt":  "No te dejan participar sin explicacion. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Furia",
+        "incorrectAnswers":  [
+                                 "Asco",
+                                 "Vergüenza",
+                                 "Alegría"
+                             ],
+        "displayOrder":  63,
+        "enabled":  true
+    },
+    {
+        "id":  "4aa2ab8d9623f725bac303c87a260f2c606da6b55d6b45835bc3da4bc2280f76",
+        "gameId":  "challenge",
+        "emotion":  "Furia",
+        "schoolStage":  "lower",
+        "prompt":  "Alguien se burla de un compañero. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Furia",
+        "incorrectAnswers":  [
+                                 "Asco",
+                                 "Vergüenza",
+                                 "Alegría"
+                             ],
+        "displayOrder":  64,
+        "enabled":  true
+    },
+    {
+        "id":  "cfc3d5b590381935de4f28e9bec1f3e1b14a8584155aec68d1c35af170fcd866",
+        "gameId":  "challenge",
+        "emotion":  "Furia",
+        "schoolStage":  "upper",
+        "prompt":  "Alguien se burla de un compañero. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Furia",
+        "incorrectAnswers":  [
+                                 "Asco",
+                                 "Vergüenza",
+                                 "Alegría"
+                             ],
+        "displayOrder":  65,
+        "enabled":  true
+    },
+    {
+        "id":  "ca7c1afb0b05f588a864cf68563f55582cad6388cca4ddf80593dd6d7d81c521",
+        "gameId":  "challenge",
+        "emotion":  "Miedo",
+        "schoolStage":  "lower",
+        "prompt":  "Escuchas un ruido de noche. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Miedo",
+        "incorrectAnswers":  [
+                                 "Ansiedad",
+                                 "Aburrimiento",
+                                 "Tristeza"
+                             ],
+        "displayOrder":  66,
+        "enabled":  true
+    },
+    {
+        "id":  "2be9215ecdb771941b2233d31b3978c2c04b57fd90d71e279bd0540bfa8e5aa6",
+        "gameId":  "challenge",
+        "emotion":  "Miedo",
+        "schoolStage":  "upper",
+        "prompt":  "Escuchas un ruido de noche. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Miedo",
+        "incorrectAnswers":  [
+                                 "Ansiedad",
+                                 "Aburrimiento",
+                                 "Tristeza"
+                             ],
+        "displayOrder":  67,
+        "enabled":  true
+    },
+    {
+        "id":  "a58fc905d0fe0a201788c4e95a949998780449907f5d8b985b29fc3e53c7310a",
+        "gameId":  "challenge",
+        "emotion":  "Miedo",
+        "schoolStage":  "lower",
+        "prompt":  "Tienes que probar algo nuevo. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Miedo",
+        "incorrectAnswers":  [
+                                 "Ansiedad",
+                                 "Aburrimiento",
+                                 "Tristeza"
+                             ],
+        "displayOrder":  68,
+        "enabled":  true
+    },
+    {
+        "id":  "3b80af6d72226fc02398d0102d1db4597ef93f3459ccedb487d56007ab0b3bd8",
+        "gameId":  "challenge",
+        "emotion":  "Miedo",
+        "schoolStage":  "upper",
+        "prompt":  "Tienes que probar algo nuevo. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Miedo",
+        "incorrectAnswers":  [
+                                 "Ansiedad",
+                                 "Aburrimiento",
+                                 "Tristeza"
+                             ],
+        "displayOrder":  69,
+        "enabled":  true
+    },
+    {
+        "id":  "cbd24f4884d1576a19054f2ed4ec5cb1439c4d394929af7152f715f58b7853e1",
+        "gameId":  "challenge",
+        "emotion":  "Miedo",
+        "schoolStage":  "lower",
+        "prompt":  "No encuentras a tu familia un momento. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Miedo",
+        "incorrectAnswers":  [
+                                 "Ansiedad",
+                                 "Aburrimiento",
+                                 "Tristeza"
+                             ],
+        "displayOrder":  70,
+        "enabled":  true
+    },
+    {
+        "id":  "93e9a558a3176edac26e6c64a11985e68a4afc937f4f09beabb7d476b58b45b6",
+        "gameId":  "challenge",
+        "emotion":  "Miedo",
+        "schoolStage":  "upper",
+        "prompt":  "No encuentras a tu familia un momento. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Miedo",
+        "incorrectAnswers":  [
+                                 "Ansiedad",
+                                 "Aburrimiento",
+                                 "Tristeza"
+                             ],
+        "displayOrder":  71,
+        "enabled":  true
+    },
+    {
+        "id":  "0f639862988bf87264c882e20cb87e05fb1e47d113be50de61fbc98f2e125048",
+        "gameId":  "challenge",
+        "emotion":  "Miedo",
+        "schoolStage":  "lower",
+        "prompt":  "Un perro grande ladra cerca. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Miedo",
+        "incorrectAnswers":  [
+                                 "Ansiedad",
+                                 "Aburrimiento",
+                                 "Tristeza"
+                             ],
+        "displayOrder":  72,
+        "enabled":  true
+    },
+    {
+        "id":  "c373c5cdbc44ba5ce1ff1ec5dfc6732da1a7626dbb3af3b029f219be2860afab",
+        "gameId":  "challenge",
+        "emotion":  "Miedo",
+        "schoolStage":  "upper",
+        "prompt":  "Un perro grande ladra cerca. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Miedo",
+        "incorrectAnswers":  [
+                                 "Ansiedad",
+                                 "Aburrimiento",
+                                 "Tristeza"
+                             ],
+        "displayOrder":  73,
+        "enabled":  true
+    },
+    {
+        "id":  "0b122e7b0516dafbad84be370defeb042b0e3fe74d1498a9acba04563f9aaded",
+        "gameId":  "challenge",
+        "emotion":  "Miedo",
+        "schoolStage":  "lower",
+        "prompt":  "Debes hablar ante la clase. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Miedo",
+        "incorrectAnswers":  [
+                                 "Ansiedad",
+                                 "Aburrimiento",
+                                 "Tristeza"
+                             ],
+        "displayOrder":  74,
+        "enabled":  true
+    },
+    {
+        "id":  "9d43170f2ae3cbc388704dadd4e5a7e86a9e44eab83b70893a9abca473a87126",
+        "gameId":  "challenge",
+        "emotion":  "Miedo",
+        "schoolStage":  "upper",
+        "prompt":  "Debes hablar ante la clase. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Miedo",
+        "incorrectAnswers":  [
+                                 "Ansiedad",
+                                 "Aburrimiento",
+                                 "Tristeza"
+                             ],
+        "displayOrder":  75,
+        "enabled":  true
+    },
+    {
+        "id":  "a790a60d364b47e6e252dc4ed76cba2e0776774e737e39386f0f5862c859a571",
+        "gameId":  "challenge",
+        "emotion":  "Miedo",
+        "schoolStage":  "lower",
+        "prompt":  "Escuchas pasos cuando estas solo en casa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Miedo",
+        "incorrectAnswers":  [
+                                 "Ansiedad",
+                                 "Aburrimiento",
+                                 "Tristeza"
+                             ],
+        "displayOrder":  76,
+        "enabled":  true
+    },
+    {
+        "id":  "c628273e0cebdb7786396184d0867cfef6c17e79e1c8042f5ac2bc48c8706394",
+        "gameId":  "challenge",
+        "emotion":  "Miedo",
+        "schoolStage":  "upper",
+        "prompt":  "Escuchas pasos cuando estas solo en casa. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Miedo",
+        "incorrectAnswers":  [
+                                 "Ansiedad",
+                                 "Aburrimiento",
+                                 "Tristeza"
+                             ],
+        "displayOrder":  77,
+        "enabled":  true
+    },
+    {
+        "id":  "c39f767af292e9d630ca3ad89026258dcf89a783400575646a060710517e9267",
+        "gameId":  "challenge",
+        "emotion":  "Miedo",
+        "schoolStage":  "lower",
+        "prompt":  "No encuentras a tu familia en una tienda. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Miedo",
+        "incorrectAnswers":  [
+                                 "Ansiedad",
+                                 "Aburrimiento",
+                                 "Tristeza"
+                             ],
+        "displayOrder":  78,
+        "enabled":  true
+    },
+    {
+        "id":  "075d408def39925cf56d4c5cbaeace064a91ed036a57b59402aeaa339d5c61d6",
+        "gameId":  "challenge",
+        "emotion":  "Miedo",
+        "schoolStage":  "upper",
+        "prompt":  "No encuentras a tu familia en una tienda. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Miedo",
+        "incorrectAnswers":  [
+                                 "Ansiedad",
+                                 "Aburrimiento",
+                                 "Tristeza"
+                             ],
+        "displayOrder":  79,
+        "enabled":  true
+    },
+    {
+        "id":  "a72e784e8a355740992897c21257068912f1ed0ddcd31a40fc11fd616e8318af",
+        "gameId":  "challenge",
+        "emotion":  "Miedo",
+        "schoolStage":  "lower",
+        "prompt":  "Un animal desconocido se acerca ladrando. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Miedo",
+        "incorrectAnswers":  [
+                                 "Ansiedad",
+                                 "Aburrimiento",
+                                 "Tristeza"
+                             ],
+        "displayOrder":  80,
+        "enabled":  true
+    },
+    {
+        "id":  "5be6590c137861fc66f615753cb7ffaa0388e65dab9817fdfdfc3cd64107db11",
+        "gameId":  "challenge",
+        "emotion":  "Miedo",
+        "schoolStage":  "upper",
+        "prompt":  "Un animal desconocido se acerca ladrando. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Miedo",
+        "incorrectAnswers":  [
+                                 "Ansiedad",
+                                 "Aburrimiento",
+                                 "Tristeza"
+                             ],
+        "displayOrder":  81,
+        "enabled":  true
+    },
+    {
+        "id":  "82514dfd87c7080687cd2f5e231d89868c967d4417929b7f923defa847d2ada0",
+        "gameId":  "challenge",
+        "emotion":  "Miedo",
+        "schoolStage":  "lower",
+        "prompt":  "Te llaman para una revision medica. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Miedo",
+        "incorrectAnswers":  [
+                                 "Ansiedad",
+                                 "Aburrimiento",
+                                 "Tristeza"
+                             ],
+        "displayOrder":  82,
+        "enabled":  true
+    },
+    {
+        "id":  "e7131d78aec3f0656e3f13ef4eb12a61c2e06c4c51b20c4282df999c752c99b2",
+        "gameId":  "challenge",
+        "emotion":  "Miedo",
+        "schoolStage":  "upper",
+        "prompt":  "Te llaman para una revision medica. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Miedo",
+        "incorrectAnswers":  [
+                                 "Ansiedad",
+                                 "Aburrimiento",
+                                 "Tristeza"
+                             ],
+        "displayOrder":  83,
+        "enabled":  true
+    },
+    {
+        "id":  "90d57848a9bf4d4b1e124f24bbdab48c00a03402f9fa99b28209ef45cfa466e9",
+        "gameId":  "challenge",
+        "emotion":  "Miedo",
+        "schoolStage":  "lower",
+        "prompt":  "Vas a dormir en un lugar nuevo. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Miedo",
+        "incorrectAnswers":  [
+                                 "Ansiedad",
+                                 "Aburrimiento",
+                                 "Tristeza"
+                             ],
+        "displayOrder":  84,
+        "enabled":  true
+    },
+    {
+        "id":  "e0e49db966e2e8108a3a13eb5fb9098f3f23f2ddb5795b2138dfce9941ab1330",
+        "gameId":  "challenge",
+        "emotion":  "Miedo",
+        "schoolStage":  "upper",
+        "prompt":  "Vas a dormir en un lugar nuevo. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Miedo",
+        "incorrectAnswers":  [
+                                 "Ansiedad",
+                                 "Aburrimiento",
+                                 "Tristeza"
+                             ],
+        "displayOrder":  85,
+        "enabled":  true
+    },
+    {
+        "id":  "84f8db38debad801aee3495e990edc9e1a5e3a952b043a4048eaf922bd0ca172",
+        "gameId":  "challenge",
+        "emotion":  "Miedo",
+        "schoolStage":  "lower",
+        "prompt":  "Se va la luz durante una tormenta. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Miedo",
+        "incorrectAnswers":  [
+                                 "Ansiedad",
+                                 "Aburrimiento",
+                                 "Tristeza"
+                             ],
+        "displayOrder":  86,
+        "enabled":  true
+    },
+    {
+        "id":  "c114eb22c068a5259f100f0c16f3933f26847c66ef2bdfea623a9a452bad368b",
+        "gameId":  "challenge",
+        "emotion":  "Miedo",
+        "schoolStage":  "upper",
+        "prompt":  "Se va la luz durante una tormenta. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Miedo",
+        "incorrectAnswers":  [
+                                 "Ansiedad",
+                                 "Aburrimiento",
+                                 "Tristeza"
+                             ],
+        "displayOrder":  87,
+        "enabled":  true
+    },
+    {
+        "id":  "d47a0e5e896eeda79ed37ac3bcfd332115a0b1d8452d93fb5530f2d7270fe5bc",
+        "gameId":  "challenge",
+        "emotion":  "Asco",
+        "schoolStage":  "lower",
+        "prompt":  "Una comida huele muy mal. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Asco",
+        "incorrectAnswers":  [
+                                 "Envidia",
+                                 "Alegría",
+                                 "Furia"
+                             ],
+        "displayOrder":  88,
+        "enabled":  true
+    },
+    {
+        "id":  "b686984303c1b1f435ad920557ebfab08e0d36b70c7da5e390aa14a5dba9d6c1",
+        "gameId":  "challenge",
+        "emotion":  "Asco",
+        "schoolStage":  "upper",
+        "prompt":  "Una comida huele muy mal. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Asco",
+        "incorrectAnswers":  [
+                                 "Envidia",
+                                 "Alegría",
+                                 "Furia"
+                             ],
+        "displayOrder":  89,
+        "enabled":  true
+    },
+    {
+        "id":  "1d3a51525c8b5daff931595d87be12fa29f0d8ea231ac39d59c5065745f97304",
+        "gameId":  "challenge",
+        "emotion":  "Asco",
+        "schoolStage":  "lower",
+        "prompt":  "Tocas algo pegajoso. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Asco",
+        "incorrectAnswers":  [
+                                 "Envidia",
+                                 "Alegría",
+                                 "Furia"
+                             ],
+        "displayOrder":  90,
+        "enabled":  true
+    },
+    {
+        "id":  "eef003170577805edc661b7680edef90357c014e8286f0dd1497221451209012",
+        "gameId":  "challenge",
+        "emotion":  "Asco",
+        "schoolStage":  "upper",
+        "prompt":  "Tocas algo pegajoso. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Asco",
+        "incorrectAnswers":  [
+                                 "Envidia",
+                                 "Alegría",
+                                 "Furia"
+                             ],
+        "displayOrder":  91,
+        "enabled":  true
+    },
+    {
+        "id":  "bc1da31704e1804f85e949da664b22904dee596140a58137b2815d9127b67fb2",
+        "gameId":  "challenge",
+        "emotion":  "Asco",
+        "schoolStage":  "lower",
+        "prompt":  "Ves basura tirada en el patio. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Asco",
+        "incorrectAnswers":  [
+                                 "Envidia",
+                                 "Alegría",
+                                 "Furia"
+                             ],
+        "displayOrder":  92,
+        "enabled":  true
+    },
+    {
+        "id":  "1547695720e7faba5809e3bcbf42206414c5cdc8a534a2da81899a022337079a",
+        "gameId":  "challenge",
+        "emotion":  "Asco",
+        "schoolStage":  "upper",
+        "prompt":  "Ves basura tirada en el patio. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Asco",
+        "incorrectAnswers":  [
+                                 "Envidia",
+                                 "Alegría",
+                                 "Furia"
+                             ],
+        "displayOrder":  93,
+        "enabled":  true
+    },
+    {
+        "id":  "3b1e89256b34c1bd546a8624f03bacd0f266c7c5a443c702bcf6b658a68212d2",
+        "gameId":  "challenge",
+        "emotion":  "Asco",
+        "schoolStage":  "lower",
+        "prompt":  "Pruebas un sabor desagradable. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Asco",
+        "incorrectAnswers":  [
+                                 "Envidia",
+                                 "Alegría",
+                                 "Furia"
+                             ],
+        "displayOrder":  94,
+        "enabled":  true
+    },
+    {
+        "id":  "136d02287cc2db18f641f5803725fb47372396046073e03e1ef20c77688e9a86",
+        "gameId":  "challenge",
+        "emotion":  "Asco",
+        "schoolStage":  "upper",
+        "prompt":  "Pruebas un sabor desagradable. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Asco",
+        "incorrectAnswers":  [
+                                 "Envidia",
+                                 "Alegría",
+                                 "Furia"
+                             ],
+        "displayOrder":  95,
+        "enabled":  true
+    },
+    {
+        "id":  "a2c2307c1e49a901c0995199dd787e6aaab5fc0cc223581feef1a5ad0588f29b",
+        "gameId":  "challenge",
+        "emotion":  "Asco",
+        "schoolStage":  "lower",
+        "prompt":  "Encuentras moho en el pan. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Asco",
+        "incorrectAnswers":  [
+                                 "Envidia",
+                                 "Alegría",
+                                 "Furia"
+                             ],
+        "displayOrder":  96,
+        "enabled":  true
+    },
+    {
+        "id":  "9e5c46fecbd5f11e973d260f61f61129880554a0c064fbbd50c316ba964b6b16",
+        "gameId":  "challenge",
+        "emotion":  "Asco",
+        "schoolStage":  "upper",
+        "prompt":  "Encuentras moho en el pan. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Asco",
+        "incorrectAnswers":  [
+                                 "Envidia",
+                                 "Alegría",
+                                 "Furia"
+                             ],
+        "displayOrder":  97,
+        "enabled":  true
+    },
+    {
+        "id":  "9b788b150eb975c3f82087747b560033ea6236dd1400c7d8bc366d0c3ab10dc6",
+        "gameId":  "challenge",
+        "emotion":  "Asco",
+        "schoolStage":  "lower",
+        "prompt":  "Una bebida tiene un sabor muy raro. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Asco",
+        "incorrectAnswers":  [
+                                 "Envidia",
+                                 "Alegría",
+                                 "Furia"
+                             ],
+        "displayOrder":  98,
+        "enabled":  true
+    },
+    {
+        "id":  "da3b20f0db96516828477e15d2ab10ee3cf0610e917e070536518c654b8da49b",
+        "gameId":  "challenge",
+        "emotion":  "Asco",
+        "schoolStage":  "upper",
+        "prompt":  "Una bebida tiene un sabor muy raro. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Asco",
+        "incorrectAnswers":  [
+                                 "Envidia",
+                                 "Alegría",
+                                 "Furia"
+                             ],
+        "displayOrder":  99,
+        "enabled":  true
+    },
+    {
+        "id":  "a124703fe06e78b1f8e48a7dd643de7e2dcccca35e1ec1284e9846260ac3a5e7",
+        "gameId":  "challenge",
+        "emotion":  "Asco",
+        "schoolStage":  "lower",
+        "prompt":  "Ves un insecto en tu comida. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Asco",
+        "incorrectAnswers":  [
+                                 "Envidia",
+                                 "Alegría",
+                                 "Furia"
+                             ],
+        "displayOrder":  100,
+        "enabled":  true
+    },
+    {
+        "id":  "62b32f9f3596628ac355623cbb1fb0254c4470f02872adca68c54536f87b7d28",
+        "gameId":  "challenge",
+        "emotion":  "Asco",
+        "schoolStage":  "upper",
+        "prompt":  "Ves un insecto en tu comida. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Asco",
+        "incorrectAnswers":  [
+                                 "Envidia",
+                                 "Alegría",
+                                 "Furia"
+                             ],
+        "displayOrder":  101,
+        "enabled":  true
+    },
+    {
+        "id":  "af0eed1fe479cc8d62cc0c6383bbab2b66df7123cf352bcdd1a5e79920ddeb37",
+        "gameId":  "challenge",
+        "emotion":  "Asco",
+        "schoolStage":  "lower",
+        "prompt":  "Tocas una superficie viscosa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Asco",
+        "incorrectAnswers":  [
+                                 "Envidia",
+                                 "Alegría",
+                                 "Furia"
+                             ],
+        "displayOrder":  102,
+        "enabled":  true
+    },
+    {
+        "id":  "1f02c849731862ffa2b664dcd302a799f68b2918cb8a3d9303014b0cd8bffa3d",
+        "gameId":  "challenge",
+        "emotion":  "Asco",
+        "schoolStage":  "upper",
+        "prompt":  "Tocas una superficie viscosa. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Asco",
+        "incorrectAnswers":  [
+                                 "Envidia",
+                                 "Alegría",
+                                 "Furia"
+                             ],
+        "displayOrder":  103,
+        "enabled":  true
+    },
+    {
+        "id":  "ce6ce7fa402b922c7b7e7772b8335658934448a659e35c345b13d587d6ed5e4f",
+        "gameId":  "challenge",
+        "emotion":  "Asco",
+        "schoolStage":  "lower",
+        "prompt":  "Un cubo de basura huele muy fuerte. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Asco",
+        "incorrectAnswers":  [
+                                 "Envidia",
+                                 "Alegría",
+                                 "Furia"
+                             ],
+        "displayOrder":  104,
+        "enabled":  true
+    },
+    {
+        "id":  "c319db64ef65003ede7294f8191046915d2f54fa7b7870ca240bdf084750966a",
+        "gameId":  "challenge",
+        "emotion":  "Asco",
+        "schoolStage":  "upper",
+        "prompt":  "Un cubo de basura huele muy fuerte. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Asco",
+        "incorrectAnswers":  [
+                                 "Envidia",
+                                 "Alegría",
+                                 "Furia"
+                             ],
+        "displayOrder":  105,
+        "enabled":  true
+    },
+    {
+        "id":  "7321a61d17b6dd197324b0065f5e7879d6ca85d4ac96f06a56458ce46df1ad4d",
+        "gameId":  "challenge",
+        "emotion":  "Asco",
+        "schoolStage":  "lower",
+        "prompt":  "Te sirven una comida que te desagrada. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Asco",
+        "incorrectAnswers":  [
+                                 "Envidia",
+                                 "Alegría",
+                                 "Furia"
+                             ],
+        "displayOrder":  106,
+        "enabled":  true
+    },
+    {
+        "id":  "9cd04510ab2ed44754a5395b580108a9188e1ea6e65ac37b5f9d42aef4607986",
+        "gameId":  "challenge",
+        "emotion":  "Asco",
+        "schoolStage":  "upper",
+        "prompt":  "Te sirven una comida que te desagrada. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Asco",
+        "incorrectAnswers":  [
+                                 "Envidia",
+                                 "Alegría",
+                                 "Furia"
+                             ],
+        "displayOrder":  107,
+        "enabled":  true
+    },
+    {
+        "id":  "6081a1d53116ff9b68feb45e876b734eaf4968c8283582d1e21d765815d1a22d",
+        "gameId":  "challenge",
+        "emotion":  "Asco",
+        "schoolStage":  "lower",
+        "prompt":  "Encuentras algo podrido en la nevera. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Asco",
+        "incorrectAnswers":  [
+                                 "Envidia",
+                                 "Alegría",
+                                 "Furia"
+                             ],
+        "displayOrder":  108,
+        "enabled":  true
+    },
+    {
+        "id":  "95b90aef627cc5e3e728e0eb306b8ff62abe3d05da0975c9355fa998bad80548",
+        "gameId":  "challenge",
+        "emotion":  "Asco",
+        "schoolStage":  "upper",
+        "prompt":  "Encuentras algo podrido en la nevera. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Asco",
+        "incorrectAnswers":  [
+                                 "Envidia",
+                                 "Alegría",
+                                 "Furia"
+                             ],
+        "displayOrder":  109,
+        "enabled":  true
+    },
+    {
+        "id":  "830167d46213a960f1660f13e6a94922bd86dea05197c7fa100d53cec65c5fed",
+        "gameId":  "challenge",
+        "emotion":  "Ansiedad",
+        "schoolStage":  "lower",
+        "prompt":  "Mañana tienes una prueba. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Ansiedad",
+        "incorrectAnswers":  [
+                                 "Vergüenza",
+                                 "Tristeza",
+                                 "Miedo"
+                             ],
+        "displayOrder":  110,
+        "enabled":  true
+    },
+    {
+        "id":  "ebfbc36ac3195dc7bc0f93954cff876e5a845f4ef80fd6af9b24238dd248a8af",
+        "gameId":  "challenge",
+        "emotion":  "Ansiedad",
+        "schoolStage":  "upper",
+        "prompt":  "Mañana tienes una prueba. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Ansiedad",
+        "incorrectAnswers":  [
+                                 "Vergüenza",
+                                 "Tristeza",
+                                 "Miedo"
+                             ],
+        "displayOrder":  111,
+        "enabled":  true
+    },
+    {
+        "id":  "198aa0377837f30a1d8dfa33886c20a108ee4d08765f04aa28953efc1f9c729b",
+        "gameId":  "challenge",
+        "emotion":  "Ansiedad",
+        "schoolStage":  "lower",
+        "prompt":  "Esperas una noticia importante. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Ansiedad",
+        "incorrectAnswers":  [
+                                 "Vergüenza",
+                                 "Tristeza",
+                                 "Miedo"
+                             ],
+        "displayOrder":  112,
+        "enabled":  true
+    },
+    {
+        "id":  "5c94972ce2d5ab559eefb9e899de928f15a905729830f085d995ea33e1f154d3",
+        "gameId":  "challenge",
+        "emotion":  "Ansiedad",
+        "schoolStage":  "upper",
+        "prompt":  "Esperas una noticia importante. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Ansiedad",
+        "incorrectAnswers":  [
+                                 "Vergüenza",
+                                 "Tristeza",
+                                 "Miedo"
+                             ],
+        "displayOrder":  113,
+        "enabled":  true
+    },
+    {
+        "id":  "994251ff191347bfcc8f2d46ad936668fd349b010b02076c1f466c51e018cf68",
+        "gameId":  "challenge",
+        "emotion":  "Ansiedad",
+        "schoolStage":  "lower",
+        "prompt":  "No sabes qué pasará en un viaje. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Ansiedad",
+        "incorrectAnswers":  [
+                                 "Vergüenza",
+                                 "Tristeza",
+                                 "Miedo"
+                             ],
+        "displayOrder":  114,
+        "enabled":  true
+    },
+    {
+        "id":  "c60a129ff1a50d503a42fa117b878ccfdf7bc58b4d3989c47cfe85feeea0e668",
+        "gameId":  "challenge",
+        "emotion":  "Ansiedad",
+        "schoolStage":  "upper",
+        "prompt":  "No sabes qué pasará en un viaje. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Ansiedad",
+        "incorrectAnswers":  [
+                                 "Vergüenza",
+                                 "Tristeza",
+                                 "Miedo"
+                             ],
+        "displayOrder":  115,
+        "enabled":  true
+    },
+    {
+        "id":  "b9e12bfdf19cfec1e90b013f95f4187b0b1457b482dda06ae33b7ab34e81b830",
+        "gameId":  "challenge",
+        "emotion":  "Ansiedad",
+        "schoolStage":  "lower",
+        "prompt":  "Tienes muchas tareas juntas. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Ansiedad",
+        "incorrectAnswers":  [
+                                 "Vergüenza",
+                                 "Tristeza",
+                                 "Miedo"
+                             ],
+        "displayOrder":  116,
+        "enabled":  true
+    },
+    {
+        "id":  "085ab2b7ba8f91afaedf09ff2c574e5683998067fe68105538a45575db5fa70b",
+        "gameId":  "challenge",
+        "emotion":  "Ansiedad",
+        "schoolStage":  "upper",
+        "prompt":  "Tienes muchas tareas juntas. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Ansiedad",
+        "incorrectAnswers":  [
+                                 "Vergüenza",
+                                 "Tristeza",
+                                 "Miedo"
+                             ],
+        "displayOrder":  117,
+        "enabled":  true
+    },
+    {
+        "id":  "52340e309d0973b1b5578dfa45d440789c8dc37db3e06a96a48efecf1da89bd2",
+        "gameId":  "challenge",
+        "emotion":  "Ansiedad",
+        "schoolStage":  "lower",
+        "prompt":  "Vas a conocer un grupo nuevo. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Ansiedad",
+        "incorrectAnswers":  [
+                                 "Vergüenza",
+                                 "Tristeza",
+                                 "Miedo"
+                             ],
+        "displayOrder":  118,
+        "enabled":  true
+    },
+    {
+        "id":  "59a74ee8628cc5f6028d0f8d2d3ba256e747da5dec7c9974a4a6e0f813269fcd",
+        "gameId":  "challenge",
+        "emotion":  "Ansiedad",
+        "schoolStage":  "upper",
+        "prompt":  "Vas a conocer un grupo nuevo. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Ansiedad",
+        "incorrectAnswers":  [
+                                 "Vergüenza",
+                                 "Tristeza",
+                                 "Miedo"
+                             ],
+        "displayOrder":  119,
+        "enabled":  true
+    },
+    {
+        "id":  "b5bcaf90c911c1de322b8ef1708b22ab616faa1d541084e0a0b20bb7c275a5a5",
+        "gameId":  "challenge",
+        "emotion":  "Ansiedad",
+        "schoolStage":  "lower",
+        "prompt":  "No sabes quien te recogera al salir. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Ansiedad",
+        "incorrectAnswers":  [
+                                 "Vergüenza",
+                                 "Tristeza",
+                                 "Miedo"
+                             ],
+        "displayOrder":  120,
+        "enabled":  true
+    },
+    {
+        "id":  "94a1276a88bcb45c129a0979c2632ad7b7e6d2dc8406aaad20e981291f4ec017",
+        "gameId":  "challenge",
+        "emotion":  "Ansiedad",
+        "schoolStage":  "upper",
+        "prompt":  "No sabes quien te recogera al salir. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Ansiedad",
+        "incorrectAnswers":  [
+                                 "Vergüenza",
+                                 "Tristeza",
+                                 "Miedo"
+                             ],
+        "displayOrder":  121,
+        "enabled":  true
+    },
+    {
+        "id":  "61403a14450d84cc313fdbcdfa93eaafd841a573262f0e6345e707e45bfc67a6",
+        "gameId":  "challenge",
+        "emotion":  "Ansiedad",
+        "schoolStage":  "lower",
+        "prompt":  "Tienes varias tareas y poco tiempo. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Ansiedad",
+        "incorrectAnswers":  [
+                                 "Vergüenza",
+                                 "Tristeza",
+                                 "Miedo"
+                             ],
+        "displayOrder":  122,
+        "enabled":  true
+    },
+    {
+        "id":  "6c76c69a74ac7ae1c603d6cce5b7da9227a82b4977a33f19e6933fbad3180cc0",
+        "gameId":  "challenge",
+        "emotion":  "Ansiedad",
+        "schoolStage":  "upper",
+        "prompt":  "Tienes varias tareas y poco tiempo. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Ansiedad",
+        "incorrectAnswers":  [
+                                 "Vergüenza",
+                                 "Tristeza",
+                                 "Miedo"
+                             ],
+        "displayOrder":  123,
+        "enabled":  true
+    },
+    {
+        "id":  "fe1777b572af403d51be71901e212cef4ceb4c9c5397e5a6fb4ed6e70452986a",
+        "gameId":  "challenge",
+        "emotion":  "Ansiedad",
+        "schoolStage":  "lower",
+        "prompt":  "Esperas el resultado de una prueba. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Ansiedad",
+        "incorrectAnswers":  [
+                                 "Vergüenza",
+                                 "Tristeza",
+                                 "Miedo"
+                             ],
+        "displayOrder":  124,
+        "enabled":  true
+    },
+    {
+        "id":  "7f51fc37d0e02dadb23e843575ed56a2454770cb55e6da6fbb676d066238dcc3",
+        "gameId":  "challenge",
+        "emotion":  "Ansiedad",
+        "schoolStage":  "upper",
+        "prompt":  "Esperas el resultado de una prueba. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Ansiedad",
+        "incorrectAnswers":  [
+                                 "Vergüenza",
+                                 "Tristeza",
+                                 "Miedo"
+                             ],
+        "displayOrder":  125,
+        "enabled":  true
+    },
+    {
+        "id":  "ab6c50d60c0ff0c13ff9e228754ba88ce4a6dbad8e0b600f050362dd438f89a6",
+        "gameId":  "challenge",
+        "emotion":  "Ansiedad",
+        "schoolStage":  "lower",
+        "prompt":  "Debes empezar una actividad desconocida. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Ansiedad",
+        "incorrectAnswers":  [
+                                 "Vergüenza",
+                                 "Tristeza",
+                                 "Miedo"
+                             ],
+        "displayOrder":  126,
+        "enabled":  true
+    },
+    {
+        "id":  "19d8670511a8566ee705cedc46c9c61f94f7ca62f1114926d78e57742f3087bf",
+        "gameId":  "challenge",
+        "emotion":  "Ansiedad",
+        "schoolStage":  "upper",
+        "prompt":  "Debes empezar una actividad desconocida. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Ansiedad",
+        "incorrectAnswers":  [
+                                 "Vergüenza",
+                                 "Tristeza",
+                                 "Miedo"
+                             ],
+        "displayOrder":  127,
+        "enabled":  true
+    },
+    {
+        "id":  "232bb54c2b19e427434f4aef49e70839601a1b7ab61b40c2e6242011d83521ff",
+        "gameId":  "challenge",
+        "emotion":  "Ansiedad",
+        "schoolStage":  "lower",
+        "prompt":  "No recuerdas si preparaste la mochila. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Ansiedad",
+        "incorrectAnswers":  [
+                                 "Vergüenza",
+                                 "Tristeza",
+                                 "Miedo"
+                             ],
+        "displayOrder":  128,
+        "enabled":  true
+    },
+    {
+        "id":  "f75789f5a6f2e05c364652b466494eda9b0a6705fa68d14cd69cba5be5212284",
+        "gameId":  "challenge",
+        "emotion":  "Ansiedad",
+        "schoolStage":  "upper",
+        "prompt":  "No recuerdas si preparaste la mochila. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Ansiedad",
+        "incorrectAnswers":  [
+                                 "Vergüenza",
+                                 "Tristeza",
+                                 "Miedo"
+                             ],
+        "displayOrder":  129,
+        "enabled":  true
+    },
+    {
+        "id":  "9168e83961b2fba4e66d968e973ac5233ee038efa0834ea7b9bde2a942d95c8c",
+        "gameId":  "challenge",
+        "emotion":  "Ansiedad",
+        "schoolStage":  "lower",
+        "prompt":  "Vas a dormir fuera de casa por primera vez. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Ansiedad",
+        "incorrectAnswers":  [
+                                 "Vergüenza",
+                                 "Tristeza",
+                                 "Miedo"
+                             ],
+        "displayOrder":  130,
+        "enabled":  true
+    },
+    {
+        "id":  "20cb1ec1101e207d94d5eaa18a84480b7dd118dc0aaaf71f3656a46dd13be2a6",
+        "gameId":  "challenge",
+        "emotion":  "Ansiedad",
+        "schoolStage":  "upper",
+        "prompt":  "Vas a dormir fuera de casa por primera vez. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Ansiedad",
+        "incorrectAnswers":  [
+                                 "Vergüenza",
+                                 "Tristeza",
+                                 "Miedo"
+                             ],
+        "displayOrder":  131,
+        "enabled":  true
+    },
+    {
+        "id":  "ff9c218fa1b13e0dea1c932b2d1c9fc95e4d8b615e84d06b3443ad3c7cfefb04",
+        "gameId":  "challenge",
+        "emotion":  "Envidia",
+        "schoolStage":  "lower",
+        "prompt":  "Un amigo recibe algo que deseabas. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Envidia",
+        "incorrectAnswers":  [
+                                 "Aburrimiento",
+                                 "Furia",
+                                 "Asco"
+                             ],
+        "displayOrder":  132,
+        "enabled":  true
+    },
+    {
+        "id":  "11c91951a7089e3505fbf5c7215c85d406c6fe7605a978ec2b053c7350da2007",
+        "gameId":  "challenge",
+        "emotion":  "Envidia",
+        "schoolStage":  "upper",
+        "prompt":  "Un amigo recibe algo que deseabas. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Envidia",
+        "incorrectAnswers":  [
+                                 "Aburrimiento",
+                                 "Furia",
+                                 "Asco"
+                             ],
+        "displayOrder":  133,
+        "enabled":  true
+    },
+    {
+        "id":  "0740ba367b6441e918ff15ba8fe6512f0127d9ecba42d4db701f60ad6f3f1cb2",
+        "gameId":  "challenge",
+        "emotion":  "Envidia",
+        "schoolStage":  "lower",
+        "prompt":  "Otro equipo gana el premio. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Envidia",
+        "incorrectAnswers":  [
+                                 "Aburrimiento",
+                                 "Furia",
+                                 "Asco"
+                             ],
+        "displayOrder":  134,
+        "enabled":  true
+    },
+    {
+        "id":  "b0e8bf3ab7d699fb01de39044a4ebcedb67718800dd3d85f4a7411ec25f11eda",
+        "gameId":  "challenge",
+        "emotion":  "Envidia",
+        "schoolStage":  "upper",
+        "prompt":  "Otro equipo gana el premio. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Envidia",
+        "incorrectAnswers":  [
+                                 "Aburrimiento",
+                                 "Furia",
+                                 "Asco"
+                             ],
+        "displayOrder":  135,
+        "enabled":  true
+    },
+    {
+        "id":  "5cb370c471bcdaade039b9cc60e0838ab63307b0df63481e737340e78a22e287",
+        "gameId":  "challenge",
+        "emotion":  "Envidia",
+        "schoolStage":  "lower",
+        "prompt":  "Alguien tiene una habilidad que admiras. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Envidia",
+        "incorrectAnswers":  [
+                                 "Aburrimiento",
+                                 "Furia",
+                                 "Asco"
+                             ],
+        "displayOrder":  136,
+        "enabled":  true
+    },
+    {
+        "id":  "880d3c3fba9264d8d2079fb50e8f2cbb2a3b93fae7e068ccb2b4d7565d7a653a",
+        "gameId":  "challenge",
+        "emotion":  "Envidia",
+        "schoolStage":  "upper",
+        "prompt":  "Alguien tiene una habilidad que admiras. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Envidia",
+        "incorrectAnswers":  [
+                                 "Aburrimiento",
+                                 "Furia",
+                                 "Asco"
+                             ],
+        "displayOrder":  137,
+        "enabled":  true
+    },
+    {
+        "id":  "3c67ed843faac2a55451fdc96235a5e0d1964e6cbd896cc943a2667d6441b1c9",
+        "gameId":  "challenge",
+        "emotion":  "Envidia",
+        "schoolStage":  "lower",
+        "prompt":  "Tu hermano estrena un juguete. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Envidia",
+        "incorrectAnswers":  [
+                                 "Aburrimiento",
+                                 "Furia",
+                                 "Asco"
+                             ],
+        "displayOrder":  138,
+        "enabled":  true
+    },
+    {
+        "id":  "3ac95eff6b376f4876064c75a37ce8e728e622e2ae5f14ee3e66cab6da12a0a1",
+        "gameId":  "challenge",
+        "emotion":  "Envidia",
+        "schoolStage":  "upper",
+        "prompt":  "Tu hermano estrena un juguete. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Envidia",
+        "incorrectAnswers":  [
+                                 "Aburrimiento",
+                                 "Furia",
+                                 "Asco"
+                             ],
+        "displayOrder":  139,
+        "enabled":  true
+    },
+    {
+        "id":  "775c1df2b550b6e41435648ab3d20ef1afca0ab03e91fc59b6d4126e40e6ab52",
+        "gameId":  "challenge",
+        "emotion":  "Envidia",
+        "schoolStage":  "lower",
+        "prompt":  "Eligen a otra persona primero. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Envidia",
+        "incorrectAnswers":  [
+                                 "Aburrimiento",
+                                 "Furia",
+                                 "Asco"
+                             ],
+        "displayOrder":  140,
+        "enabled":  true
+    },
+    {
+        "id":  "66d80aa7a8c81627ee3909292c99c52c12f400cfc21bfdf696d0e711a6041ee0",
+        "gameId":  "challenge",
+        "emotion":  "Envidia",
+        "schoolStage":  "upper",
+        "prompt":  "Eligen a otra persona primero. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Envidia",
+        "incorrectAnswers":  [
+                                 "Aburrimiento",
+                                 "Furia",
+                                 "Asco"
+                             ],
+        "displayOrder":  141,
+        "enabled":  true
+    },
+    {
+        "id":  "807e270910f79ff95b21d993197b5d7598e8fd9738395ebd498ddfda78b13875",
+        "gameId":  "challenge",
+        "emotion":  "Envidia",
+        "schoolStage":  "lower",
+        "prompt":  "Un amigo consigue el juguete que querias. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Envidia",
+        "incorrectAnswers":  [
+                                 "Aburrimiento",
+                                 "Furia",
+                                 "Asco"
+                             ],
+        "displayOrder":  142,
+        "enabled":  true
+    },
+    {
+        "id":  "40e2dbc9d14e5df251a3dc46801572abd14a74e1a5709fc1afeb1aa982880bc4",
+        "gameId":  "challenge",
+        "emotion":  "Envidia",
+        "schoolStage":  "upper",
+        "prompt":  "Un amigo consigue el juguete que querias. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Envidia",
+        "incorrectAnswers":  [
+                                 "Aburrimiento",
+                                 "Furia",
+                                 "Asco"
+                             ],
+        "displayOrder":  143,
+        "enabled":  true
+    },
+    {
+        "id":  "96826ec7182803cc71914a38121b8de4c5a34ffaeea1ec973408868d06e96f65",
+        "gameId":  "challenge",
+        "emotion":  "Envidia",
+        "schoolStage":  "lower",
+        "prompt":  "Tu hermana recibe un regalo que te gusta. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Envidia",
+        "incorrectAnswers":  [
+                                 "Aburrimiento",
+                                 "Furia",
+                                 "Asco"
+                             ],
+        "displayOrder":  144,
+        "enabled":  true
+    },
+    {
+        "id":  "d7d2589f433afb5ea92503af42e796d4cf2fbf2f8398df2c107d132e4c250aa2",
+        "gameId":  "challenge",
+        "emotion":  "Envidia",
+        "schoolStage":  "upper",
+        "prompt":  "Tu hermana recibe un regalo que te gusta. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Envidia",
+        "incorrectAnswers":  [
+                                 "Aburrimiento",
+                                 "Furia",
+                                 "Asco"
+                             ],
+        "displayOrder":  145,
+        "enabled":  true
+    },
+    {
+        "id":  "ec1d94c0b70e6eef3ef5d6f329f70390c0d1249c9d56db3a612a70ec9c1213d9",
+        "gameId":  "challenge",
+        "emotion":  "Envidia",
+        "schoolStage":  "lower",
+        "prompt":  "Otro equipo gana una medalla. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Envidia",
+        "incorrectAnswers":  [
+                                 "Aburrimiento",
+                                 "Furia",
+                                 "Asco"
+                             ],
+        "displayOrder":  146,
+        "enabled":  true
+    },
+    {
+        "id":  "f5e469f9017019abd38bf171bf4f6c12de38d69dbd038920c8b6660001f8ca60",
+        "gameId":  "challenge",
+        "emotion":  "Envidia",
+        "schoolStage":  "upper",
+        "prompt":  "Otro equipo gana una medalla. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Envidia",
+        "incorrectAnswers":  [
+                                 "Aburrimiento",
+                                 "Furia",
+                                 "Asco"
+                             ],
+        "displayOrder":  147,
+        "enabled":  true
+    },
+    {
+        "id":  "012ecbda47eb88c8dd819f25e0cbed2bec08073be8f5456054742cd8a7e3271e",
+        "gameId":  "challenge",
+        "emotion":  "Envidia",
+        "schoolStage":  "lower",
+        "prompt":  "Alguien recibe elogios por una habilidad que admiras. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Envidia",
+        "incorrectAnswers":  [
+                                 "Aburrimiento",
+                                 "Furia",
+                                 "Asco"
+                             ],
+        "displayOrder":  148,
+        "enabled":  true
+    },
+    {
+        "id":  "b4a23f7d2d9f182f92257b8f2a9cab81660c5071841711636efb5ccb187a3cf2",
+        "gameId":  "challenge",
+        "emotion":  "Envidia",
+        "schoolStage":  "upper",
+        "prompt":  "Alguien recibe elogios por una habilidad que admiras. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Envidia",
+        "incorrectAnswers":  [
+                                 "Aburrimiento",
+                                 "Furia",
+                                 "Asco"
+                             ],
+        "displayOrder":  149,
+        "enabled":  true
+    },
+    {
+        "id":  "786ffcfbc1679b93048ea28430bd2a8621a86e850d5ec12746eac962e01691a5",
+        "gameId":  "challenge",
+        "emotion":  "Envidia",
+        "schoolStage":  "lower",
+        "prompt":  "Tu companero sale elegido para el papel principal. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Envidia",
+        "incorrectAnswers":  [
+                                 "Aburrimiento",
+                                 "Furia",
+                                 "Asco"
+                             ],
+        "displayOrder":  150,
+        "enabled":  true
+    },
+    {
+        "id":  "85d61d67e7ec934b1913d1e2f1b46925c4a07bcba2b1b13ddd0fbd6ddfaf2208",
+        "gameId":  "challenge",
+        "emotion":  "Envidia",
+        "schoolStage":  "upper",
+        "prompt":  "Tu companero sale elegido para el papel principal. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Envidia",
+        "incorrectAnswers":  [
+                                 "Aburrimiento",
+                                 "Furia",
+                                 "Asco"
+                             ],
+        "displayOrder":  151,
+        "enabled":  true
+    },
+    {
+        "id":  "123ef265632ed1dd32d851a3729ba48cbee892a0c3e0199794ab3bd76f9f4c2b",
+        "gameId":  "challenge",
+        "emotion":  "Envidia",
+        "schoolStage":  "lower",
+        "prompt":  "Un amigo puede hacer algo que tu aun practicas. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Envidia",
+        "incorrectAnswers":  [
+                                 "Aburrimiento",
+                                 "Furia",
+                                 "Asco"
+                             ],
+        "displayOrder":  152,
+        "enabled":  true
+    },
+    {
+        "id":  "3292f4e818ebabfb6247a67bcdfef1846f49d2767854eb2334397132d4825bbb",
+        "gameId":  "challenge",
+        "emotion":  "Envidia",
+        "schoolStage":  "upper",
+        "prompt":  "Un amigo puede hacer algo que tu aun practicas. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Envidia",
+        "incorrectAnswers":  [
+                                 "Aburrimiento",
+                                 "Furia",
+                                 "Asco"
+                             ],
+        "displayOrder":  153,
+        "enabled":  true
+    },
+    {
+        "id":  "c16976b581232cb35ee9ac8e5bf181ef049b6180aee5f2cbdac9f29756ae9eb6",
+        "gameId":  "challenge",
+        "emotion":  "Vergüenza",
+        "schoolStage":  "lower",
+        "prompt":  "Te equivocas delante de todos. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Vergüenza",
+        "incorrectAnswers":  [
+                                 "Alegría",
+                                 "Miedo",
+                                 "Ansiedad"
+                             ],
+        "displayOrder":  154,
+        "enabled":  true
+    },
+    {
+        "id":  "c56aa3a7c48002a8b8af4795e097e3a1f4fa2ec18a81c8a5a9b3720f01e6d5c8",
+        "gameId":  "challenge",
+        "emotion":  "Vergüenza",
+        "schoolStage":  "upper",
+        "prompt":  "Te equivocas delante de todos. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Vergüenza",
+        "incorrectAnswers":  [
+                                 "Alegría",
+                                 "Miedo",
+                                 "Ansiedad"
+                             ],
+        "displayOrder":  155,
+        "enabled":  true
+    },
+    {
+        "id":  "ce296a57000c0d4131368a9f1aded38092d435c61b9ee26509069139ceb54f46",
+        "gameId":  "challenge",
+        "emotion":  "Vergüenza",
+        "schoolStage":  "lower",
+        "prompt":  "Te hacen un cumplido en público. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Vergüenza",
+        "incorrectAnswers":  [
+                                 "Alegría",
+                                 "Miedo",
+                                 "Ansiedad"
+                             ],
+        "displayOrder":  156,
+        "enabled":  true
+    },
+    {
+        "id":  "ccc41403bab9974a6ca39a560ca6ce1f5e16ff40d5bdfeacff9ecfadf808ee78",
+        "gameId":  "challenge",
+        "emotion":  "Vergüenza",
+        "schoolStage":  "upper",
+        "prompt":  "Te hacen un cumplido en público. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Vergüenza",
+        "incorrectAnswers":  [
+                                 "Alegría",
+                                 "Miedo",
+                                 "Ansiedad"
+                             ],
+        "displayOrder":  157,
+        "enabled":  true
+    },
+    {
+        "id":  "6f6e0a1cbb582114b69b4adcd6312ad42c981ed1899774d36e9d40f15f0b6ffd",
+        "gameId":  "challenge",
+        "emotion":  "Vergüenza",
+        "schoolStage":  "lower",
+        "prompt":  "Olvidas una frase al hablar. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Vergüenza",
+        "incorrectAnswers":  [
+                                 "Alegría",
+                                 "Miedo",
+                                 "Ansiedad"
+                             ],
+        "displayOrder":  158,
+        "enabled":  true
+    },
+    {
+        "id":  "25320dc8dc9a8a078c9cfbd1bbd3b35280ed41aa4668ba15806b9fc7e6995c0f",
+        "gameId":  "challenge",
+        "emotion":  "Vergüenza",
+        "schoolStage":  "upper",
+        "prompt":  "Olvidas una frase al hablar. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Vergüenza",
+        "incorrectAnswers":  [
+                                 "Alegría",
+                                 "Miedo",
+                                 "Ansiedad"
+                             ],
+        "displayOrder":  159,
+        "enabled":  true
+    },
+    {
+        "id":  "a4a36cc45cedc30e9207af4432d98f86635357cadce33dcd643480880805dc89",
+        "gameId":  "challenge",
+        "emotion":  "Vergüenza",
+        "schoolStage":  "lower",
+        "prompt":  "Todos miran tu actuación. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Vergüenza",
+        "incorrectAnswers":  [
+                                 "Alegría",
+                                 "Miedo",
+                                 "Ansiedad"
+                             ],
+        "displayOrder":  160,
+        "enabled":  true
+    },
+    {
+        "id":  "fa770b305ef46a8c33371386247661c48db56e4890d999687d014d80eb24b152",
+        "gameId":  "challenge",
+        "emotion":  "Vergüenza",
+        "schoolStage":  "upper",
+        "prompt":  "Todos miran tu actuación. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Vergüenza",
+        "incorrectAnswers":  [
+                                 "Alegría",
+                                 "Miedo",
+                                 "Ansiedad"
+                             ],
+        "displayOrder":  161,
+        "enabled":  true
+    },
+    {
+        "id":  "ce5b69b9c04b75dc3060b110551be269819c062779b3fef402cb87f0defc1ba8",
+        "gameId":  "challenge",
+        "emotion":  "Vergüenza",
+        "schoolStage":  "lower",
+        "prompt":  "Tropiezas al entrar en clase. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Vergüenza",
+        "incorrectAnswers":  [
+                                 "Alegría",
+                                 "Miedo",
+                                 "Ansiedad"
+                             ],
+        "displayOrder":  162,
+        "enabled":  true
+    },
+    {
+        "id":  "7dca96e5ff52eba454b85db378e8a5488220a1fb0af303a2a7eb1c07dd6157c0",
+        "gameId":  "challenge",
+        "emotion":  "Vergüenza",
+        "schoolStage":  "upper",
+        "prompt":  "Tropiezas al entrar en clase. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Vergüenza",
+        "incorrectAnswers":  [
+                                 "Alegría",
+                                 "Miedo",
+                                 "Ansiedad"
+                             ],
+        "displayOrder":  163,
+        "enabled":  true
+    },
+    {
+        "id":  "5b362ea96037014777e735ad196ccc7846ff7057150bd283b63c457d41d651f1",
+        "gameId":  "challenge",
+        "emotion":  "Vergüenza",
+        "schoolStage":  "lower",
+        "prompt":  "Lees una palabra de forma equivocada en voz alta. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Vergüenza",
+        "incorrectAnswers":  [
+                                 "Alegría",
+                                 "Miedo",
+                                 "Ansiedad"
+                             ],
+        "displayOrder":  164,
+        "enabled":  true
+    },
+    {
+        "id":  "b265adbc553b53514d32f4ec955613946f63569660f6ba302bd8f4e242eb28f8",
+        "gameId":  "challenge",
+        "emotion":  "Vergüenza",
+        "schoolStage":  "upper",
+        "prompt":  "Lees una palabra de forma equivocada en voz alta. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Vergüenza",
+        "incorrectAnswers":  [
+                                 "Alegría",
+                                 "Miedo",
+                                 "Ansiedad"
+                             ],
+        "displayOrder":  165,
+        "enabled":  true
+    },
+    {
+        "id":  "e8094cf35612bd4a22265e60ce22ce5a486b7284f25b5f0204e633b6290c94c5",
+        "gameId":  "challenge",
+        "emotion":  "Vergüenza",
+        "schoolStage":  "lower",
+        "prompt":  "Te cantan el cumpleanos delante de todos. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Vergüenza",
+        "incorrectAnswers":  [
+                                 "Alegría",
+                                 "Miedo",
+                                 "Ansiedad"
+                             ],
+        "displayOrder":  166,
+        "enabled":  true
+    },
+    {
+        "id":  "e41362bcab72a79a1c3c4efeeb00037b87e11cca53eb2e100addf3566cf4e2e5",
+        "gameId":  "challenge",
+        "emotion":  "Vergüenza",
+        "schoolStage":  "upper",
+        "prompt":  "Te cantan el cumpleanos delante de todos. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Vergüenza",
+        "incorrectAnswers":  [
+                                 "Alegría",
+                                 "Miedo",
+                                 "Ansiedad"
+                             ],
+        "displayOrder":  167,
+        "enabled":  true
+    },
+    {
+        "id":  "7adeee8e387d90ad7c3cfa3497b29969976bfec67c3264f983eb46cdf8b53b17",
+        "gameId":  "challenge",
+        "emotion":  "Vergüenza",
+        "schoolStage":  "lower",
+        "prompt":  "Te manchas la camiseta durante la comida. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Vergüenza",
+        "incorrectAnswers":  [
+                                 "Alegría",
+                                 "Miedo",
+                                 "Ansiedad"
+                             ],
+        "displayOrder":  168,
+        "enabled":  true
+    },
+    {
+        "id":  "ef278b76e36c68d0d092b97ac23a21039dc7866a840b9ac26b77fd4376024777",
+        "gameId":  "challenge",
+        "emotion":  "Vergüenza",
+        "schoolStage":  "upper",
+        "prompt":  "Te manchas la camiseta durante la comida. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Vergüenza",
+        "incorrectAnswers":  [
+                                 "Alegría",
+                                 "Miedo",
+                                 "Ansiedad"
+                             ],
+        "displayOrder":  169,
+        "enabled":  true
+    },
+    {
+        "id":  "72c1703844fe1215964f48285146eb4f8cdd9bcc682fe10698810cfb5bdb9f5e",
+        "gameId":  "challenge",
+        "emotion":  "Vergüenza",
+        "schoolStage":  "lower",
+        "prompt":  "Olvidas lo que ibas a decir en una presentacion. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Vergüenza",
+        "incorrectAnswers":  [
+                                 "Alegría",
+                                 "Miedo",
+                                 "Ansiedad"
+                             ],
+        "displayOrder":  170,
+        "enabled":  true
+    },
+    {
+        "id":  "7ccc2e273ccb5c2633ec37945ced83d4c01d742b9e5ee1a377f518726d236903",
+        "gameId":  "challenge",
+        "emotion":  "Vergüenza",
+        "schoolStage":  "upper",
+        "prompt":  "Olvidas lo que ibas a decir en una presentacion. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Vergüenza",
+        "incorrectAnswers":  [
+                                 "Alegría",
+                                 "Miedo",
+                                 "Ansiedad"
+                             ],
+        "displayOrder":  171,
+        "enabled":  true
+    },
+    {
+        "id":  "9776143364b92ef1a12c104a436a686986f04e3fb1289120e415fbe93231a4a9",
+        "gameId":  "challenge",
+        "emotion":  "Vergüenza",
+        "schoolStage":  "lower",
+        "prompt":  "Todos aplauden algo que hiciste y te miran. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Vergüenza",
+        "incorrectAnswers":  [
+                                 "Alegría",
+                                 "Miedo",
+                                 "Ansiedad"
+                             ],
+        "displayOrder":  172,
+        "enabled":  true
+    },
+    {
+        "id":  "705d891349dd46ac9bbd9c0c6146301a53545e793884acd4daa8cc5ff3d9381c",
+        "gameId":  "challenge",
+        "emotion":  "Vergüenza",
+        "schoolStage":  "upper",
+        "prompt":  "Todos aplauden algo que hiciste y te miran. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Vergüenza",
+        "incorrectAnswers":  [
+                                 "Alegría",
+                                 "Miedo",
+                                 "Ansiedad"
+                             ],
+        "displayOrder":  173,
+        "enabled":  true
+    },
+    {
+        "id":  "d88c1ba63a8c3a0d83fb7442ac237f9991ffc408bdfee36aaf7f71545b4faa8c",
+        "gameId":  "challenge",
+        "emotion":  "Vergüenza",
+        "schoolStage":  "lower",
+        "prompt":  "Te equivocas al responder y alguien te corrige. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Vergüenza",
+        "incorrectAnswers":  [
+                                 "Alegría",
+                                 "Miedo",
+                                 "Ansiedad"
+                             ],
+        "displayOrder":  174,
+        "enabled":  true
+    },
+    {
+        "id":  "f01affa580094b072076b3d40bd27439c6a1685ba7878870656f3c9adf1c3c78",
+        "gameId":  "challenge",
+        "emotion":  "Vergüenza",
+        "schoolStage":  "upper",
+        "prompt":  "Te equivocas al responder y alguien te corrige. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Vergüenza",
+        "incorrectAnswers":  [
+                                 "Alegría",
+                                 "Miedo",
+                                 "Ansiedad"
+                             ],
+        "displayOrder":  175,
+        "enabled":  true
+    },
+    {
+        "id":  "1d4c791c2ed97562ddfebb9e08c951cf6c6784223315637cd0cf34f855975215",
+        "gameId":  "challenge",
+        "emotion":  "Aburrimiento",
+        "schoolStage":  "lower",
+        "prompt":  "Llevas mucho rato esperando. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Aburrimiento",
+        "incorrectAnswers":  [
+                                 "Tristeza",
+                                 "Asco",
+                                 "Envidia"
+                             ],
+        "displayOrder":  176,
+        "enabled":  true
+    },
+    {
+        "id":  "df64f3f6f1c79e76a5f17962ded83968beec247928d788c3aa36349b4d277593",
+        "gameId":  "challenge",
+        "emotion":  "Aburrimiento",
+        "schoolStage":  "upper",
+        "prompt":  "Llevas mucho rato esperando. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Aburrimiento",
+        "incorrectAnswers":  [
+                                 "Tristeza",
+                                 "Asco",
+                                 "Envidia"
+                             ],
+        "displayOrder":  177,
+        "enabled":  true
+    },
+    {
+        "id":  "f1838f2ed4c50b29c17210cf3b1802c99a7b03cdc8f7955c2512886efe4a2026",
+        "gameId":  "challenge",
+        "emotion":  "Aburrimiento",
+        "schoolStage":  "lower",
+        "prompt":  "La actividad no te interesa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Aburrimiento",
+        "incorrectAnswers":  [
+                                 "Tristeza",
+                                 "Asco",
+                                 "Envidia"
+                             ],
+        "displayOrder":  178,
+        "enabled":  true
+    },
+    {
+        "id":  "a605ee636d49728536f8931b40fc5772c6e2dee9b44aeab6171ea7701a817d53",
+        "gameId":  "challenge",
+        "emotion":  "Aburrimiento",
+        "schoolStage":  "upper",
+        "prompt":  "La actividad no te interesa. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Aburrimiento",
+        "incorrectAnswers":  [
+                                 "Tristeza",
+                                 "Asco",
+                                 "Envidia"
+                             ],
+        "displayOrder":  179,
+        "enabled":  true
+    },
+    {
+        "id":  "e6cb12bce654943f923279917d917d1fbf4f08d556a34f5d92c6a7240bc122dc",
+        "gameId":  "challenge",
+        "emotion":  "Aburrimiento",
+        "schoolStage":  "lower",
+        "prompt":  "No sabes a qué jugar. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Aburrimiento",
+        "incorrectAnswers":  [
+                                 "Tristeza",
+                                 "Asco",
+                                 "Envidia"
+                             ],
+        "displayOrder":  180,
+        "enabled":  true
+    },
+    {
+        "id":  "9592ac792b45afc93546bdb3eefb653fc6f9a733dedd572d87fa1dbe3a750e6e",
+        "gameId":  "challenge",
+        "emotion":  "Aburrimiento",
+        "schoolStage":  "upper",
+        "prompt":  "No sabes a qué jugar. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Aburrimiento",
+        "incorrectAnswers":  [
+                                 "Tristeza",
+                                 "Asco",
+                                 "Envidia"
+                             ],
+        "displayOrder":  181,
+        "enabled":  true
+    },
+    {
+        "id":  "83c1051fd0bb46b1d072567c475d442a0214df16b2f9c640b3e0c7f59129d466",
+        "gameId":  "challenge",
+        "emotion":  "Aburrimiento",
+        "schoolStage":  "lower",
+        "prompt":  "Una explicación se hace muy larga. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Aburrimiento",
+        "incorrectAnswers":  [
+                                 "Tristeza",
+                                 "Asco",
+                                 "Envidia"
+                             ],
+        "displayOrder":  182,
+        "enabled":  true
+    },
+    {
+        "id":  "fa89af6cbdcbb2ba7b083e2cf09dd03a7ecbe8e60bee58484fb8ffbcb2769976",
+        "gameId":  "challenge",
+        "emotion":  "Aburrimiento",
+        "schoolStage":  "upper",
+        "prompt":  "Una explicación se hace muy larga. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Aburrimiento",
+        "incorrectAnswers":  [
+                                 "Tristeza",
+                                 "Asco",
+                                 "Envidia"
+                             ],
+        "displayOrder":  183,
+        "enabled":  true
+    },
+    {
+        "id":  "7ab088ae75bd6b3802a8547a43c6c0484612604d90f06de9b51f622a1d255c28",
+        "gameId":  "challenge",
+        "emotion":  "Aburrimiento",
+        "schoolStage":  "lower",
+        "prompt":  "Llueve y no puedes salir. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Aburrimiento",
+        "incorrectAnswers":  [
+                                 "Tristeza",
+                                 "Asco",
+                                 "Envidia"
+                             ],
+        "displayOrder":  184,
+        "enabled":  true
+    },
+    {
+        "id":  "6504e0964c4dd27baa449a9a679bc26c08ac3c1456cf4c61f24334b6b0f4fa6c",
+        "gameId":  "challenge",
+        "emotion":  "Aburrimiento",
+        "schoolStage":  "upper",
+        "prompt":  "Llueve y no puedes salir. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Aburrimiento",
+        "incorrectAnswers":  [
+                                 "Tristeza",
+                                 "Asco",
+                                 "Envidia"
+                             ],
+        "displayOrder":  185,
+        "enabled":  true
+    },
+    {
+        "id":  "e5fbacc705cbf7f55f1c686ae1fbfe3fdb552e189d9807dab401b086eb948bdf",
+        "gameId":  "challenge",
+        "emotion":  "Aburrimiento",
+        "schoolStage":  "lower",
+        "prompt":  "Ya terminaste todos tus juegos por hoy. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Aburrimiento",
+        "incorrectAnswers":  [
+                                 "Tristeza",
+                                 "Asco",
+                                 "Envidia"
+                             ],
+        "displayOrder":  186,
+        "enabled":  true
+    },
+    {
+        "id":  "a770b7560d4ade1ebabbf7a02c17bbc9336e68cfdac54b8571424ef0d6207c4e",
+        "gameId":  "challenge",
+        "emotion":  "Aburrimiento",
+        "schoolStage":  "upper",
+        "prompt":  "Ya terminaste todos tus juegos por hoy. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Aburrimiento",
+        "incorrectAnswers":  [
+                                 "Tristeza",
+                                 "Asco",
+                                 "Envidia"
+                             ],
+        "displayOrder":  187,
+        "enabled":  true
+    },
+    {
+        "id":  "f526254efe34737c6b2f96c0faa0e481d9f8c374551272e0f9ae1b143ff1e1ed",
+        "gameId":  "challenge",
+        "emotion":  "Aburrimiento",
+        "schoolStage":  "lower",
+        "prompt":  "Esperas mucho rato en una fila. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Aburrimiento",
+        "incorrectAnswers":  [
+                                 "Tristeza",
+                                 "Asco",
+                                 "Envidia"
+                             ],
+        "displayOrder":  188,
+        "enabled":  true
+    },
+    {
+        "id":  "0b988eb71c07a49af7c628857a20513481056e134cd2db90b41e78670ebd5a1f",
+        "gameId":  "challenge",
+        "emotion":  "Aburrimiento",
+        "schoolStage":  "upper",
+        "prompt":  "Esperas mucho rato en una fila. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Aburrimiento",
+        "incorrectAnswers":  [
+                                 "Tristeza",
+                                 "Asco",
+                                 "Envidia"
+                             ],
+        "displayOrder":  189,
+        "enabled":  true
+    },
+    {
+        "id":  "815072907e08e70a21e7ae384c797311e7ed0e527353fec46dba01a790c9e9d0",
+        "gameId":  "challenge",
+        "emotion":  "Aburrimiento",
+        "schoolStage":  "lower",
+        "prompt":  "La actividad que toca no te interesa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Aburrimiento",
+        "incorrectAnswers":  [
+                                 "Tristeza",
+                                 "Asco",
+                                 "Envidia"
+                             ],
+        "displayOrder":  190,
+        "enabled":  true
+    },
+    {
+        "id":  "b33c5a8763275f5ca0882c9ac17254938a680e117497df521855adf5e74949b3",
+        "gameId":  "challenge",
+        "emotion":  "Aburrimiento",
+        "schoolStage":  "upper",
+        "prompt":  "La actividad que toca no te interesa. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Aburrimiento",
+        "incorrectAnswers":  [
+                                 "Tristeza",
+                                 "Asco",
+                                 "Envidia"
+                             ],
+        "displayOrder":  191,
+        "enabled":  true
+    },
+    {
+        "id":  "1440ac431cb641ddfcfa1258f24ba130e76a6a067a6d45ce40256b9efff0b755",
+        "gameId":  "challenge",
+        "emotion":  "Aburrimiento",
+        "schoolStage":  "lower",
+        "prompt":  "No se te ocurre a que jugar con tus amigos. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Aburrimiento",
+        "incorrectAnswers":  [
+                                 "Tristeza",
+                                 "Asco",
+                                 "Envidia"
+                             ],
+        "displayOrder":  192,
+        "enabled":  true
+    },
+    {
+        "id":  "3d9b7f315a90079a9e0515ed5b55500baa03d1a8d1a8e7e629f5e2b61a31af43",
+        "gameId":  "challenge",
+        "emotion":  "Aburrimiento",
+        "schoolStage":  "upper",
+        "prompt":  "No se te ocurre a que jugar con tus amigos. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Aburrimiento",
+        "incorrectAnswers":  [
+                                 "Tristeza",
+                                 "Asco",
+                                 "Envidia"
+                             ],
+        "displayOrder":  193,
+        "enabled":  true
+    },
+    {
+        "id":  "6ebb2ef874d0dd6e5a334695d3ad15239ccf13ed1d8793c8b4cf97f1455e994d",
+        "gameId":  "challenge",
+        "emotion":  "Aburrimiento",
+        "schoolStage":  "lower",
+        "prompt":  "Una historia tarda mucho en empezar. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Aburrimiento",
+        "incorrectAnswers":  [
+                                 "Tristeza",
+                                 "Asco",
+                                 "Envidia"
+                             ],
+        "displayOrder":  194,
+        "enabled":  true
+    },
+    {
+        "id":  "201a546d2248dc25a069aa3df380b426fd32cf14f16dd503f629c79e1750dd7a",
+        "gameId":  "challenge",
+        "emotion":  "Aburrimiento",
+        "schoolStage":  "upper",
+        "prompt":  "Una historia tarda mucho en empezar. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Aburrimiento",
+        "incorrectAnswers":  [
+                                 "Tristeza",
+                                 "Asco",
+                                 "Envidia"
+                             ],
+        "displayOrder":  195,
+        "enabled":  true
+    },
+    {
+        "id":  "645a8e9ddf70935827702d6f183868a174750157f23ea33f64edc27cc042f1a8",
+        "gameId":  "challenge",
+        "emotion":  "Aburrimiento",
+        "schoolStage":  "lower",
+        "prompt":  "Tienes que esperar a que termine una reunion. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Aburrimiento",
+        "incorrectAnswers":  [
+                                 "Tristeza",
+                                 "Asco",
+                                 "Envidia"
+                             ],
+        "displayOrder":  196,
+        "enabled":  true
+    },
+    {
+        "id":  "bc4123678b89b9114153dcf95641aae8a6b956b1b6395012d4b55b1b605dab5c",
+        "gameId":  "challenge",
+        "emotion":  "Aburrimiento",
+        "schoolStage":  "upper",
+        "prompt":  "Tienes que esperar a que termine una reunion. Piensa en la emoción más precisa. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Aburrimiento",
+        "incorrectAnswers":  [
+                                 "Tristeza",
+                                 "Asco",
+                                 "Envidia"
+                             ],
+        "displayOrder":  197,
+        "enabled":  true
+    },
+    {
+        "id":  "75ea98288e9ce538b918b40c6e8b7d1098225717da84a0d1939528c5091af5d0",
+        "gameId":  "roulette",
+        "emotion":  "Alegría",
+        "schoolStage":  "all",
+        "prompt":  "¿Cuál de estas situaciones puede relacionarse con esta emoción?",
+        "correctAnswer":  "Una situación que puede hacerte sentir alegría",
+        "incorrectAnswers":  [
+                                 "Algo que siempre hace sentir igual a todo el mundo",
+                                 "Una situación sin ninguna emoción posible",
+                                 "Algo que solo pueden sentir las personas adultas"
+                             ],
+        "displayOrder":  0,
+        "enabled":  true
+    },
+    {
+        "id":  "91a1b9c6009f45b8e1e8425158c29b5c2e674589cf630ea987aaf3cff7bc04cb",
+        "gameId":  "roulette",
+        "emotion":  "Alegría",
+        "schoolStage":  "all",
+        "prompt":  "¿Qué señal puede notar tu cuerpo?",
+        "correctAnswer":  "Cambios en la cara, la barriga o el corazón",
+        "incorrectAnswers":  [
+                                 "El cuerpo nunca cambia",
+                                 "Solo cambia el color de la ropa",
+                                 "Todas las personas notan siempre exactamente lo mismo"
+                             ],
+        "displayOrder":  1,
+        "enabled":  true
+    },
+    {
+        "id":  "c75861e608468f08202156ceaea14fe25cde1ba1fe043dd99b888879a972e16c",
+        "gameId":  "roulette",
+        "emotion":  "Alegría",
+        "schoolStage":  "all",
+        "prompt":  "¿Qué opción ayuda a escuchar esta emoción?",
+        "correctAnswer":  "Parar, ponerle nombre y pedir apoyo si lo necesito",
+        "incorrectAnswers":  [
+                                 "Esconderla y no contársela a nadie",
+                                 "Obligarme a estar feliz enseguida",
+                                 "Burlarme de quien se siente así"
+                             ],
+        "displayOrder":  2,
+        "enabled":  true
+    },
+    {
+        "id":  "53d90ee4ae6987e790cc5f6d7e18a278d783434d82c8f8f540666f9fe7dec7b5",
+        "gameId":  "train",
+        "emotion":  "Asco",
+        "schoolStage":  "all",
+        "prompt":  "¿En qué vagón estaba Asco?",
+        "correctAnswer":  "El vagón que ocupaba en esa ronda (posición aleatoria del 1 al 9)",
+        "incorrectAnswers":  [
+                                 "Los otros 8 vagones de esa ronda"
+                             ],
+        "displayOrder":  0,
+        "enabled":  true
+    },
+    {
+        "id":  "d78c551b7e12467c8c859df754b4dffdff7e96bac6a218b3777a9f95232ec015",
+        "gameId":  "train",
+        "emotion":  "Vergüenza",
+        "schoolStage":  "all",
+        "prompt":  "¿En qué vagón estaba Vergüenza?",
+        "correctAnswer":  "El vagón que ocupaba en esa ronda (posición aleatoria del 1 al 9)",
+        "incorrectAnswers":  [
+                                 "Los otros 8 vagones de esa ronda"
+                             ],
+        "displayOrder":  1,
+        "enabled":  true
+    },
+    {
+        "id":  "85bb0307b067643c247c3e8e947adb35bb35f693c949a1ab9464cda3084650fd",
+        "gameId":  "train",
+        "emotion":  "Tristeza",
+        "schoolStage":  "all",
+        "prompt":  "¿En qué vagón estaba Tristeza?",
+        "correctAnswer":  "El vagón que ocupaba en esa ronda (posición aleatoria del 1 al 9)",
+        "incorrectAnswers":  [
+                                 "Los otros 8 vagones de esa ronda"
+                             ],
+        "displayOrder":  2,
+        "enabled":  true
+    },
+    {
+        "id":  "5ec1d03b4900d0e8d8cd4bdd7bc06b8d03bc569cf53af2f51a1d3022967c651d",
+        "gameId":  "mirror",
+        "emotion":  "Alegría",
+        "schoolStage":  "all",
+        "prompt":  "Has aprendido a montar en bici y sonríes de satisfacción. ¿Qué puedes sentir?",
+        "correctAnswer":  "Alegría",
+        "incorrectAnswers":  [
+                                 "Furia",
+                                 "Asco",
+                                 "Vergüenza"
+                             ],
+        "displayOrder":  12,
+        "enabled":  true
+    },
+    {
+        "id":  "d4d60389f89a1563cb12d56ea2ab7565b77bdeaf38d77b5b11c11397b42c0de1",
+        "gameId":  "mirror",
+        "emotion":  "Tristeza",
+        "schoolStage":  "all",
+        "prompt":  "Se acaba la visita de alguien querido y te dan ganas de llorar. ¿Qué puedes sentir?",
+        "correctAnswer":  "Tristeza",
+        "incorrectAnswers":  [
+                                 "Miedo",
+                                 "Ansiedad",
+                                 "Aburrimiento"
+                             ],
+        "displayOrder":  13,
+        "enabled":  true
+    },
+    {
+        "id":  "a17750e5dfa876f81382f2b070eaac32394cd5e0dd61036265e7ff3d3ab1ca05",
+        "gameId":  "mirror",
+        "emotion":  "Furia",
+        "schoolStage":  "all",
+        "prompt":  "Te quitan tu material sin permiso y notas mucho enfado. ¿Qué emoción aparece?",
+        "correctAnswer":  "Furia",
+        "incorrectAnswers":  [
+                                 "Asco",
+                                 "Envidia",
+                                 "Alegría"
+                             ],
+        "displayOrder":  14,
+        "enabled":  true
+    },
+    {
+        "id":  "a42d75a019fbca68d3a3dcf6e3ec7c1d865391e06952f53f9b10d57d91e97cd3",
+        "gameId":  "mirror",
+        "emotion":  "Miedo",
+        "schoolStage":  "all",
+        "prompt":  "Ves una sombra desconocida de noche y quieres buscar protección. ¿Qué puedes sentir?",
+        "correctAnswer":  "Miedo",
+        "incorrectAnswers":  [
+                                 "Ansiedad",
+                                 "Vergüenza",
+                                 "Tristeza"
+                             ],
+        "displayOrder":  15,
+        "enabled":  true
+    },
+    {
+        "id":  "a616af33af6e846b87413c90181997a4091034814f09273447bd1ab7f87da103",
+        "gameId":  "mirror",
+        "emotion":  "Asco",
+        "schoolStage":  "all",
+        "prompt":  "Ves comida podrida y sientes ganas de apartarla. ¿Qué emoción aparece?",
+        "correctAnswer":  "Asco",
+        "incorrectAnswers":  [
+                                 "Envidia",
+                                 "Aburrimiento",
+                                 "Furia"
+                             ],
+        "displayOrder":  16,
+        "enabled":  true
+    },
+    {
+        "id":  "aeebfd51d4b80640a337f3bcec0decf4e78bd61aaed375f70812d5e56b3096d7",
+        "gameId":  "mirror",
+        "emotion":  "Ansiedad",
+        "schoolStage":  "all",
+        "prompt":  "No paras de pensar en si te saldrá bien la prueba de mañana. ¿Qué puedes sentir?",
+        "correctAnswer":  "Ansiedad",
+        "incorrectAnswers":  [
+                                 "Vergüenza",
+                                 "Alegría",
+                                 "Miedo"
+                             ],
+        "displayOrder":  17,
+        "enabled":  true
+    },
+    {
+        "id":  "7e1dd5bcf8fecfb556e59d8945392790ad085a42802e3e561a65be45d3f04839",
+        "gameId":  "mirror",
+        "emotion":  "Envidia",
+        "schoolStage":  "all",
+        "prompt":  "Deseas tener los patines nuevos de tu compañero. ¿Qué emoción podría aparecer?",
+        "correctAnswer":  "Envidia",
+        "incorrectAnswers":  [
+                                 "Aburrimiento",
+                                 "Tristeza",
+                                 "Asco"
+                             ],
+        "displayOrder":  18,
+        "enabled":  true
+    },
+    {
+        "id":  "971eb39450a43deebaccdc9e7395d63e3bda1daa2ff471a829eae0d02e8497d7",
+        "gameId":  "mirror",
+        "emotion":  "Vergüenza",
+        "schoolStage":  "all",
+        "prompt":  "Te toca presentarte y te ruborizas al sentir todas las miradas. ¿Qué puedes sentir?",
+        "correctAnswer":  "Vergüenza",
+        "incorrectAnswers":  [
+                                 "Alegría",
+                                 "Furia",
+                                 "Ansiedad"
+                             ],
+        "displayOrder":  19,
+        "enabled":  true
+    },
+    {
+        "id":  "1e08845b5de357a5d66a16b9e17bf579ff868ab0d920c4f1085b125f7567afec",
+        "gameId":  "mirror",
+        "emotion":  "Aburrimiento",
+        "schoolStage":  "all",
+        "prompt":  "Repites una tarea sin interés y el tiempo se te hace muy lento. ¿Qué puedes sentir?",
+        "correctAnswer":  "Aburrimiento",
+        "incorrectAnswers":  [
+                                 "Tristeza",
+                                 "Miedo",
+                                 "Envidia"
+                             ],
+        "displayOrder":  20,
+        "enabled":  true
+    },
+    {
+        "id":  "c7fda7552dd40eb6a49f3785b82957778223bb664709977901bd66c0ac14d3d1",
+        "gameId":  "mirror",
+        "emotion":  "Alegría",
+        "schoolStage":  "all",
+        "prompt":  "Vuelves a ver a tu mejor amiga y sonríes al abrazarla. ¿Qué puedes sentir?",
+        "correctAnswer":  "Alegría",
+        "incorrectAnswers":  [
+                                 "Furia",
+                                 "Asco",
+                                 "Vergüenza"
+                             ],
+        "displayOrder":  21,
+        "enabled":  true
+    },
+    {
+        "id":  "4a4799f45abf3365e9fc345975654e67ac5e09dd37b836760905740692e76907",
+        "gameId":  "mirror",
+        "emotion":  "Tristeza",
+        "schoolStage":  "all",
+        "prompt":  "Extrañas a tu mascota cuando pasas unos días lejos. ¿Qué puedes sentir?",
+        "correctAnswer":  "Tristeza",
+        "incorrectAnswers":  [
+                                 "Miedo",
+                                 "Ansiedad",
+                                 "Aburrimiento"
+                             ],
+        "displayOrder":  22,
+        "enabled":  true
+    },
+    {
+        "id":  "e12c1a1de10f4bb8b9824f41c65be0db614f8f31bb9195e6f73f03f68d65653c",
+        "gameId":  "mirror",
+        "emotion":  "Furia",
+        "schoolStage":  "all",
+        "prompt":  "Alguien destruye tu construcción a propósito y te enfadas. ¿Qué emoción notas?",
+        "correctAnswer":  "Furia",
+        "incorrectAnswers":  [
+                                 "Asco",
+                                 "Envidia",
+                                 "Alegría"
+                             ],
+        "displayOrder":  23,
+        "enabled":  true
+    },
+    {
+        "id":  "21f03d21ba13a3abc0d0b815d822866f040c6b71c202f49c098a32c6f1cab0ed",
+        "gameId":  "mirror",
+        "emotion":  "Miedo",
+        "schoolStage":  "all",
+        "prompt":  "Un trueno te sobresalta y buscas refugio. ¿Qué puedes sentir?",
+        "correctAnswer":  "Miedo",
+        "incorrectAnswers":  [
+                                 "Ansiedad",
+                                 "Vergüenza",
+                                 "Tristeza"
+                             ],
+        "displayOrder":  24,
+        "enabled":  true
+    },
+    {
+        "id":  "876e7a89af47a8702893db6a8776324b8ad99d7f99570d9ff0a472117abbaabf",
+        "gameId":  "mirror",
+        "emotion":  "Asco",
+        "schoolStage":  "all",
+        "prompt":  "Un sabor desagradable te da ganas de escupir. ¿Qué emoción notas?",
+        "correctAnswer":  "Asco",
+        "incorrectAnswers":  [
+                                 "Envidia",
+                                 "Aburrimiento",
+                                 "Furia"
+                             ],
+        "displayOrder":  25,
+        "enabled":  true
+    },
+    {
+        "id":  "56d354af328dabec73e861d0a4fb235d4e6a8cde48156884b552b7b710bd4a63",
+        "gameId":  "mirror",
+        "emotion":  "Ansiedad",
+        "schoolStage":  "all",
+        "prompt":  "Esperas una nota importante y no puedes dejar de preocuparte. ¿Qué puedes sentir?",
+        "correctAnswer":  "Ansiedad",
+        "incorrectAnswers":  [
+                                 "Vergüenza",
+                                 "Alegría",
+                                 "Miedo"
+                             ],
+        "displayOrder":  26,
+        "enabled":  true
+    },
+    {
+        "id":  "a7c8236593de8c28df81a6a61c35892bed82c33bda81d614c26cce98a9b0b78f",
+        "gameId":  "mirror",
+        "emotion":  "Envidia",
+        "schoolStage":  "all",
+        "prompt":  "Querrías recibir el mismo premio que han dado a otra persona. ¿Qué puedes sentir?",
+        "correctAnswer":  "Envidia",
+        "incorrectAnswers":  [
+                                 "Aburrimiento",
+                                 "Tristeza",
+                                 "Asco"
+                             ],
+        "displayOrder":  27,
+        "enabled":  true
+    },
+    {
+        "id":  "a91f667992a4c12bf7e7c0507daa28dc665fa29626be507c988ba347eb8d1939",
+        "gameId":  "mirror",
+        "emotion":  "Vergüenza",
+        "schoolStage":  "all",
+        "prompt":  "Te das cuenta de que llevas la camiseta al revés y te ruborizas cuando te miran. ¿Qué puedes sentir?",
+        "correctAnswer":  "Vergüenza",
+        "incorrectAnswers":  [
+                                 "Alegría",
+                                 "Furia",
+                                 "Ansiedad"
+                             ],
+        "displayOrder":  28,
+        "enabled":  true
+    },
+    {
+        "id":  "afb42708d6733465464fb1712e414b59836fde96c881e813ae9715d8e99ba9c4",
+        "gameId":  "mirror",
+        "emotion":  "Aburrimiento",
+        "schoolStage":  "all",
+        "prompt":  "Esperas sin nada que hacer y bostezas de desinterés. ¿Qué puedes sentir?",
+        "correctAnswer":  "Aburrimiento",
+        "incorrectAnswers":  [
+                                 "Tristeza",
+                                 "Miedo",
+                                 "Envidia"
+                             ],
+        "displayOrder":  29,
+        "enabled":  true
+    },
+    {
+        "id":  "7ee2f2a2ec3e47bf9eae09eecd6a9ab169ad6fdd3c8d52a917e1cd554014324b",
+        "gameId":  "detective",
+        "emotion":  "Alegría",
+        "schoolStage":  "all",
+        "prompt":  "A Inés le sale una canción tras practicar y sonríe orgullosa. ¿Qué puede sentir?",
+        "correctAnswer":  "Alegría",
+        "incorrectAnswers":  [
+                                 "Furia",
+                                 "Asco",
+                                 "Vergüenza"
+                             ],
+        "displayOrder":  12,
+        "enabled":  true
+    },
+    {
+        "id":  "f7e24a61fb9bd08e4ccf456bf8437306f70df45658a0c6d0d9241ed4e921f170",
+        "gameId":  "detective",
+        "emotion":  "Tristeza",
+        "schoolStage":  "all",
+        "prompt":  "Hugo se despide de su prima y llora porque la echará de menos. ¿Qué puede sentir?",
+        "correctAnswer":  "Tristeza",
+        "incorrectAnswers":  [
+                                 "Miedo",
+                                 "Ansiedad",
+                                 "Aburrimiento"
+                             ],
+        "displayOrder":  13,
+        "enabled":  true
+    },
+    {
+        "id":  "ef6d6c99c14fbc67cd431ec585dc9d2cf827fcc7b95d05b1365482b103cfed47",
+        "gameId":  "detective",
+        "emotion":  "Furia",
+        "schoolStage":  "all",
+        "prompt":  "A Sara le borran su trabajo a propósito y se enfada. ¿Qué emoción aparece?",
+        "correctAnswer":  "Furia",
+        "incorrectAnswers":  [
+                                 "Asco",
+                                 "Envidia",
+                                 "Alegría"
+                             ],
+        "displayOrder":  14,
+        "enabled":  true
+    },
+    {
+        "id":  "47695be57328a864647abbbc4cd4983e690a505ca542cb4204be6466e3badf8a",
+        "gameId":  "detective",
+        "emotion":  "Miedo",
+        "schoolStage":  "all",
+        "prompt":  "Mateo ve un perro que le gruñe y busca protección. ¿Qué puede sentir?",
+        "correctAnswer":  "Miedo",
+        "incorrectAnswers":  [
+                                 "Ansiedad",
+                                 "Vergüenza",
+                                 "Tristeza"
+                             ],
+        "displayOrder":  15,
+        "enabled":  true
+    },
+    {
+        "id":  "f4e31ed31371da81a033603952043955e732310ce5dc1b854db42589305ca2a3",
+        "gameId":  "detective",
+        "emotion":  "Asco",
+        "schoolStage":  "all",
+        "prompt":  "A Elsa le dan arcadas al oler un alimento estropeado. ¿Qué emoción aparece?",
+        "correctAnswer":  "Asco",
+        "incorrectAnswers":  [
+                                 "Envidia",
+                                 "Aburrimiento",
+                                 "Furia"
+                             ],
+        "displayOrder":  16,
+        "enabled":  true
+    },
+    {
+        "id":  "5faf1a1b14ef257fd859aa3744c8cdb7e5e49a0ea75aee5a534b430c95732d67",
+        "gameId":  "detective",
+        "emotion":  "Ansiedad",
+        "schoolStage":  "all",
+        "prompt":  "Bruno piensa una y otra vez en el examen y está inquieto. ¿Qué puede sentir?",
+        "correctAnswer":  "Ansiedad",
+        "incorrectAnswers":  [
+                                 "Vergüenza",
+                                 "Alegría",
+                                 "Miedo"
+                             ],
+        "displayOrder":  17,
+        "enabled":  true
+    },
+    {
+        "id":  "ad5bfb1d1fe70e1fb571b84817f8f8835f73fc2fb262940238417d29a79a3fc8",
+        "gameId":  "detective",
+        "emotion":  "Envidia",
+        "schoolStage":  "all",
+        "prompt":  "Alma desea tener la bicicleta que le han regalado a su vecino. ¿Qué puede sentir?",
+        "correctAnswer":  "Envidia",
+        "incorrectAnswers":  [
+                                 "Aburrimiento",
+                                 "Tristeza",
+                                 "Asco"
+                             ],
+        "displayOrder":  18,
+        "enabled":  true
+    },
+    {
+        "id":  "d38cfd39671549725c7b632f458b932c8649a47f8052b8dbb31c3f766fbeffff",
+        "gameId":  "detective",
+        "emotion":  "Vergüenza",
+        "schoolStage":  "all",
+        "prompt":  "A Nico se le olvida el texto en el escenario y se ruboriza. ¿Qué puede sentir?",
+        "correctAnswer":  "Vergüenza",
+        "incorrectAnswers":  [
+                                 "Alegría",
+                                 "Furia",
+                                 "Ansiedad"
+                             ],
+        "displayOrder":  19,
+        "enabled":  true
+    },
+    {
+        "id":  "64607ab68020986309128fddcfba5c4445c943656123f1d707621ea2abf9de5a",
+        "gameId":  "detective",
+        "emotion":  "Aburrimiento",
+        "schoolStage":  "all",
+        "prompt":  "Lola espera en una sala sin nada que hacer y pierde el interés. ¿Qué puede sentir?",
+        "correctAnswer":  "Aburrimiento",
+        "incorrectAnswers":  [
+                                 "Tristeza",
+                                 "Miedo",
+                                 "Envidia"
+                             ],
+        "displayOrder":  20,
+        "enabled":  true
+    },
+    {
+        "id":  "b003d05c71981eb02202959ae4077bb2b427175c9f89c74f343114e421553f02",
+        "gameId":  "detective",
+        "emotion":  "Alegría",
+        "schoolStage":  "all",
+        "prompt":  "Amir recibe una visita que esperaba y salta sonriendo. ¿Qué puede sentir?",
+        "correctAnswer":  "Alegría",
+        "incorrectAnswers":  [
+                                 "Furia",
+                                 "Asco",
+                                 "Vergüenza"
+                             ],
+        "displayOrder":  21,
+        "enabled":  true
+    },
+    {
+        "id":  "6e5d3999d9d7fdad5421be6cc9f9cdf9962e3da607151d8e24eaf89573da30bc",
+        "gameId":  "detective",
+        "emotion":  "Tristeza",
+        "schoolStage":  "all",
+        "prompt":  "A Celia se le pierde una foto especial y llora por ella. ¿Qué puede sentir?",
+        "correctAnswer":  "Tristeza",
+        "incorrectAnswers":  [
+                                 "Miedo",
+                                 "Ansiedad",
+                                 "Aburrimiento"
+                             ],
+        "displayOrder":  22,
+        "enabled":  true
+    },
+    {
+        "id":  "32170fd9b0e1ff5e8958e45fe72695fcdbf005b1a41f492199b8420156f6f076",
+        "gameId":  "detective",
+        "emotion":  "Furia",
+        "schoolStage":  "all",
+        "prompt":  "Iván protesta enfadado porque alguien hace trampas. ¿Qué emoción aparece?",
+        "correctAnswer":  "Furia",
+        "incorrectAnswers":  [
+                                 "Asco",
+                                 "Envidia",
+                                 "Alegría"
+                             ],
+        "displayOrder":  23,
+        "enabled":  true
+    },
+    {
+        "id":  "d5a202117e06ede53c70dee378db96205091848b0665f45cc9d07edb0ac70ccc",
+        "gameId":  "detective",
+        "emotion":  "Miedo",
+        "schoolStage":  "all",
+        "prompt":  "Abril se asusta al oír pasos desconocidos en la oscuridad. ¿Qué puede sentir?",
+        "correctAnswer":  "Miedo",
+        "incorrectAnswers":  [
+                                 "Ansiedad",
+                                 "Vergüenza",
+                                 "Tristeza"
+                             ],
+        "displayOrder":  24,
+        "enabled":  true
+    },
+    {
+        "id":  "90d251fa396b623fa8c431568363bfaeb128c7959fcb9af7f2373380d1525b1d",
+        "gameId":  "detective",
+        "emotion":  "Asco",
+        "schoolStage":  "all",
+        "prompt":  "A Joel le repugna tocar un resto de comida viscosa. ¿Qué emoción aparece?",
+        "correctAnswer":  "Asco",
+        "incorrectAnswers":  [
+                                 "Envidia",
+                                 "Aburrimiento",
+                                 "Furia"
+                             ],
+        "displayOrder":  25,
+        "enabled":  true
+    },
+    {
+        "id":  "7e3bd2b0e29b0668712f48d8267c192401b9b25143e1b13beea9b0283eb410d7",
+        "gameId":  "detective",
+        "emotion":  "Ansiedad",
+        "schoolStage":  "all",
+        "prompt":  "Mara se preocupa por todo lo que podría salir mal mañana. ¿Qué puede sentir?",
+        "correctAnswer":  "Ansiedad",
+        "incorrectAnswers":  [
+                                 "Vergüenza",
+                                 "Alegría",
+                                 "Miedo"
+                             ],
+        "displayOrder":  26,
+        "enabled":  true
+    },
+    {
+        "id":  "09d987e27c53e8c1cbc8e89b20e83698e0d20150677c98e718d2787efc76eff4",
+        "gameId":  "detective",
+        "emotion":  "Envidia",
+        "schoolStage":  "all",
+        "prompt":  "Teo quiere ser quien reciba los elogios que recibe su hermano. ¿Qué podría sentir?",
+        "correctAnswer":  "Envidia",
+        "incorrectAnswers":  [
+                                 "Aburrimiento",
+                                 "Tristeza",
+                                 "Asco"
+                             ],
+        "displayOrder":  27,
+        "enabled":  true
+    },
+    {
+        "id":  "c5baad0b65b37ea1083aabc3639bf1a3ab1a795888f3d7aa932552278bd97744",
+        "gameId":  "detective",
+        "emotion":  "Vergüenza",
+        "schoolStage":  "all",
+        "prompt":  "Olivia se sonroja cuando todos ven que se ha equivocado al leer. ¿Qué puede sentir?",
+        "correctAnswer":  "Vergüenza",
+        "incorrectAnswers":  [
+                                 "Alegría",
+                                 "Furia",
+                                 "Ansiedad"
+                             ],
+        "displayOrder":  28,
+        "enabled":  true
+    },
+    {
+        "id":  "b7945b60fa5576852566eee8d28d8a76136887bbcb5898dfa33120103bb53f79",
+        "gameId":  "detective",
+        "emotion":  "Aburrimiento",
+        "schoolStage":  "all",
+        "prompt":  "Eric ya no se entretiene con una actividad muy repetitiva. ¿Qué puede sentir?",
+        "correctAnswer":  "Aburrimiento",
+        "incorrectAnswers":  [
+                                 "Tristeza",
+                                 "Miedo",
+                                 "Envidia"
+                             ],
+        "displayOrder":  29,
+        "enabled":  true
+    }
+]

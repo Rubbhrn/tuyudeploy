@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 584" width="512" height="584"><defs>
+<clipPath id="nohead"><path clip-rule="evenodd" d="M-200 -200 H800 V800 H-200Z
+ M135 178 a121 107 0 1 0 242 0
+ a121 107 0 1 0 -242 0Z"/></clipPath>
+<clipPath id="hem"><rect x="0" y="0" width="512" height="400"/></clipPath>
+<clipPath id="torso"><path d="M200 262 C186 290 182 330 182 362 C182 402 212 424 256 424 C300 424 330 402 330 362 C330 330 326 290 312 262Z"/></clipPath>
+<linearGradient id="gog" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B3E5FC" stop-opacity=".75"/><stop offset="1" stop-color="#0288D1" stop-opacity=".6"/></linearGradient></defs><g transform="translate(0 70)"><path d="M140 168 Q256 150 372 168" fill="none" stroke="#263238" stroke-width="16" stroke-linecap="round"/><path d="M140 168 Q256 150 372 168" fill="none" stroke="#00ACC1" stroke-width="9" stroke-linecap="round"/><rect x="166" y="144" width="180" height="64" rx="30" fill="url(#gog)" stroke="#E65100" stroke-width="9"/><rect x="166" y="144" width="180" height="64" rx="30" fill="none" stroke="#FF9800" stroke-width="4"/><path d="M256 150 V202" stroke="#E65100" stroke-width="7"/><path d="M184 162 Q192 154 202 156" stroke="#FFFFFF" stroke-width="4" fill="none" stroke-linecap="round" opacity=".8"/><path d="M276 162 Q284 154 294 156" stroke="#FFFFFF" stroke-width="4" fill="none" stroke-linecap="round" opacity=".8"/></g></svg>
